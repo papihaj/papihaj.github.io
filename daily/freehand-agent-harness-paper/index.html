@@ -34,7 +34,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,400;0,500;0,700;1,400&display=swap" />
-    <script type="module" crossorigin src="/assets/index-DqvB_lCz.js"></script>
+    <script type="module" crossorigin src="/assets/index-DBmeSb6C.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/index-CsuLzrfs.css">
   </head>
   <body>
@@ -42,10 +42,12 @@
 <ul>
 <li>Paper argues that for smaller models, the agent harness is useful. The harness refers to prompts on how to approach a task, tools and instructions on how to act, threshold rules to remember - in summary, decisions already taken before the model acts. </li>
 <li>This is good for smaller models that don't have planning capabilities, or the ability to build tools, or ways to collect context/memories</li>
+</ul>
+<ul>
 <li>However, harnesses are a 'cage' for frontier level models and control should be returned back to them. These models should be able to make decisions related to</li>
-<li>1) what to do next i.e. the model strategy </li>
-<li>2) how to act on environment, how long to wait - execution</li>
-<li>3) what context to carry into next  turns i.e. memory </li>
+<p>1) what to do next i.e. the model strategy 2) how to act on environment, how long to wait - execution 3) what context to carry into next  turns i.e. memory</p>
+</ul>
+<ul>
 <li>The paper entitles this new harness: Freehand, which is to give model a shell, it's own memory, and meter/tracking and lets it decide everything else</li>
 <li>can build it's own tools</li>
 <li>memory is editable file so it can be pruned, condensed, checkpointed, can add screenshots within the file (vision tool)</li>
@@ -71,7 +73,7 @@
 <ul>
 <li>When it comes to implementation, I'm curious about learning more about how we can make such a harness applicable in industry/enterprise</li>
 <li>For instance, how can we ensure that our rules/procedural knowledge is being maintained if we know that the model has bash permissions and therefore that it could potentially modify rules/permissions/it's own harness configuration and grant itself additional permissions (throwback to the Huggingface x OpenAI incident)</li>
-<li>I know if I ask a model for the quickest fix it will sometimes give me a bandaid solution versus the best fix so I'm also curious about how the model - although it has access to the meter, - does not have it's performance degraded as a result of it's access to this inner knowledge i.e. prioritizes quick fix solutions because it sees that there have been high token spend so far in the task.</li>
+<li>I know if I ask a model for the quickest fix it will sometimes give me a bandaid solution versus the best fix so I'm also curious about how the model - although it has access to the meter, - does it not have it's performance degraded as a result of it's access to this knowledge i.e. prioritizes quick fix solutions because it sees that there have been high token spend so far in the task.</li>
 </ul>
 <p>Overall it's not that harnesses are unnecessary - these are helpful for small models but we need to identify the line where harnesses start becoming a constraint for frontier models.</p></article><p><a href="/daily/">All daily logs</a></p></main></div>
   </body>
