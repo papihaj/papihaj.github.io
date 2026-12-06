@@ -1,5 +1,5 @@
 const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/NoteMarkdown-CNq7UFMP.js","assets/vendor-C_2_LtZj.js"])))=>i.map(i=>d[i]);
-import{_ as W}from"./index-BHHtJTsx.js";import{r as p,j as e,L as I,d as E}from"./vendor-C_2_LtZj.js";import{u as L,P as C}from"./shared-3QGtcaNe.js";const F=`---
+import{_ as W}from"./index-B2f8x33X.js";import{r as p,j as e,L as I,d as E}from"./vendor-C_2_LtZj.js";import{u as L,P as C}from"./shared-3QGtcaNe.js";const F=`---
 date: 2026-11-02
 tags:
   - aws-exam
@@ -703,7 +703,7 @@ Today I was deep-diving into research for harnesses and context engineering. I c
 
 ![[Pasted image 20261205224701.png|359]]
 
-I keep seeing this idea reiterated across the board that minimalistic harnesses are key for reducing context bloat and to give control back to the model - goes along with this [paper I read](https://joharapurkar.com/daily/freehand-agent-harness-paper) a couple days ago (the Freehand harness was actually >> Pi in that paper). Since open source models are so strong now, I think it's a good time to revisit my tool bench and I also like not having to be tied to a single provider. I'll be doing my experiments and reporting back, after I do an [ōsōji](https://www.japanhouselondon.uk/read-and-watch/osoji-how-japan-makes-a-fresh-start-at-new-year/) of my skills and plugins.
+I keep seeing this idea reiterated across the board that minimalistic harnesses are key for reducing context bloat and to give control back to the model - goes along with this [paper I read](https://joharapurkar.com/daily/freehand-agent-harness-paper) a couple days ago (the Freehand harness was actually >> Pi in that paper). Since open source models are so strong now, I think it's a good time to revisit my harness and I also like not having to be tied to a single provider. I'll be doing my experiments and reporting back, after I do an [ōsōji](https://www.japanhouselondon.uk/read-and-watch/osoji-how-japan-makes-a-fresh-start-at-new-year/) of my skills and plugins.
 
 `,we=`---
 date: 2026-11-17
