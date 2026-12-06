@@ -34,13 +34,13 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,400;0,500;0,700;1,400&display=swap" />
-    <script type="module" crossorigin src="/assets/index-Bzrhsi_J.js"></script>
+    <script type="module" crossorigin src="/assets/index-Chlg_qze.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/vendor-C_2_LtZj.js">
     <link rel="modulepreload" crossorigin href="/assets/shared-3QGtcaNe.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-CsuLzrfs.css">
+    <link rel="stylesheet" crossorigin href="/assets/index-DOaSnr2a.css">
   </head>
   <body>
-    <div id="root"><main><h1>Papiha Joharapurkar</h1><nav><a href="/">home</a> <a href="/work">work</a> <a href="/projects">projects</a> <a href="/daily">daily</a> <a href="/socials">socials</a></nav><article><h2>agent systems</h2><p><time datetime="2026-11-27">November 27, 2026</time></p><p>Hello readers! As someone who's been working with agents for almost a year now, I wanted to do a couple logs dedicated to how I understand agents and how I build them. In my day job, I am working to create agents to automate and make real world data workflows faster.</p>
+    <div id="root"><main><p class="daily-byline"><a href="/daily/">papiha joharapurkar</a> / <a href="/daily/">daily logs</a></p><article><h2>agent systems</h2><p><time datetime="2026-11-27">November 27, 2026</time></p><p>Hello readers! As someone who's been working with agents for almost a year now, I wanted to do a couple logs dedicated to how I understand agents and how I build them. In my day job, I am working to create agents to automate and make real world data workflows faster.</p>
 <p>I personally like to think of agents as a big while loop. While some condition, the agent will keep working and then after the condition is fulfilled, it will stop.</p>
 <pre><code>while condition:
 	agent goes brrrrr
@@ -57,6 +57,6 @@ return final_output</code></pre>
 <p>Tools refers to external capabilities available to the model. For instance, a tool could include an isolated module such as disease-code-retrieval. We could instruct the agent that it has access to such a tool and we can provide a tool registry to the agent so that it can call this specific tool if the codes are needed by the agent to execute a task.</p>
 <p>Memory I have covered in a <a href="https://joharapurkar.com/daily/memory-with-agents-in-smallville">prior log as well</a>, and this refers to past experiences that can be used as specific knowledge for agents to further act on. Often, the context stream cannot retain all event data especially if agents are long-horizon working agents, so memory is important in these cases to ensure past insights can be compacted for agents to draw from afterwards for context. Not every agent needs memory - the alternative could be that data is being saved in external stores instead. In the project that I work in, rather than saving memories, we save states and checkpoints for the ID of the run so that future subagents or the agent continuing to work can retrieve that ID - I suppose in a way, this is closer to persistence rather than memory.</p>
 <p>The environment is what the agent works in and executes actions and uses the outputs to feed back into itself. For instance, if an agent needed to run a SQL query, it could have access to a Snowflake environment and warehouse to run the query and after running, it's outputs would be returned back to the agent.</p>
-<p>The LLM is the main brain - the reasoning agent and the degree to which it has control can impact the whole agent's flexibility. If it is the one deciding which steps to take next, which sub-agents to call, it will be a more agentic driven example. This is where the LLM is processing the memories, the plans and decide the tools to call and observe the outputs and deciding what to do next. Alternatively, if there is code deciding the next steps or actions, this is more of a workflow system rather than agentic. This dial of more agentic or more code-driven can be upto the designers of the agent system.</p></article><p><a href="/daily/">All daily logs</a></p></main></div>
+<p>The LLM is the main brain - the reasoning agent and the degree to which it has control can impact the whole agent's flexibility. If it is the one deciding which steps to take next, which sub-agents to call, it will be a more agentic driven example. This is where the LLM is processing the memories, the plans and decide the tools to call and observe the outputs and deciding what to do next. Alternatively, if there is code deciding the next steps or actions, this is more of a workflow system rather than agentic. This dial of more agentic or more code-driven can be upto the designers of the agent system.</p></article></main></div>
   </body>
 </html>

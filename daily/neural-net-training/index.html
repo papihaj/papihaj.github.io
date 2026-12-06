@@ -34,13 +34,13 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,400;0,500;0,700;1,400&display=swap" />
-    <script type="module" crossorigin src="/assets/index-Bzrhsi_J.js"></script>
+    <script type="module" crossorigin src="/assets/index-Chlg_qze.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/vendor-C_2_LtZj.js">
     <link rel="modulepreload" crossorigin href="/assets/shared-3QGtcaNe.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-CsuLzrfs.css">
+    <link rel="stylesheet" crossorigin href="/assets/index-DOaSnr2a.css">
   </head>
   <body>
-    <div id="root"><main><h1>Papiha Joharapurkar</h1><nav><a href="/">home</a> <a href="/work">work</a> <a href="/projects">projects</a> <a href="/daily">daily</a> <a href="/socials">socials</a></nav><article><h2>neural net training</h2><p><time datetime="2026-10-22">October 22, 2026</time></p><p>Training a neural network involves 3 steps: 1) Create the neural network (covered in previous note) 2) Determine the loss function/cost function to be used.</p>
+    <div id="root"><main><p class="daily-byline"><a href="/daily/">papiha joharapurkar</a> / <a href="/daily/">daily logs</a></p><article><h2>neural net training</h2><p><time datetime="2026-10-22">October 22, 2026</time></p><p>Training a neural network involves 3 steps: 1) Create the neural network (covered in previous note) 2) Determine the loss function/cost function to be used.</p>
 <ul>
 <li>If dealing with a binary classification problem, can use binary cross entropy</li>
 <li>If regression, can use mean squared error</li>
@@ -56,6 +56,6 @@
 <li>The function is g(z) = 1/(1+e^(-z)) </li>
 <p>We need activation functions in a neural network different than just linear functions in order to capture non-linear patterns in the data.</p>
 </ul>
-<p>There's a reason the field has progressed towards using ReLU activation functions (especially within the hidden layers). It's because: 1) Compared to sigmoid function which includes exponentials, it is quicker to compute ReLU and this leads to more efficiency during gradient descent. 2) The sigmoid function has two parts of the graph that are flat, so minimizing the loss with gradient descent process is harder than in ReLU which only has a single flat portion in the curve. This causes a vanishing gradient problem because the partial derivative in these regions would be close to 0 in these flat regions which means that weight updates would stall. However, for the output layer (depending on the final answer), the above activation functions may be useful in those cases.</p></article><p><a href="/daily/">All daily logs</a></p></main></div>
+<p>There's a reason the field has progressed towards using ReLU activation functions (especially within the hidden layers). It's because: 1) Compared to sigmoid function which includes exponentials, it is quicker to compute ReLU and this leads to more efficiency during gradient descent. 2) The sigmoid function has two parts of the graph that are flat, so minimizing the loss with gradient descent process is harder than in ReLU which only has a single flat portion in the curve. This causes a vanishing gradient problem because the partial derivative in these regions would be close to 0 in these flat regions which means that weight updates would stall. However, for the output layer (depending on the final answer), the above activation functions may be useful in those cases.</p></article></main></div>
   </body>
 </html>

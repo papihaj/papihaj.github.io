@@ -34,15 +34,15 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,400;0,500;0,700;1,400&display=swap" />
-    <script type="module" crossorigin src="/assets/index-Bzrhsi_J.js"></script>
+    <script type="module" crossorigin src="/assets/index-Chlg_qze.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/vendor-C_2_LtZj.js">
     <link rel="modulepreload" crossorigin href="/assets/shared-3QGtcaNe.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-CsuLzrfs.css">
+    <link rel="stylesheet" crossorigin href="/assets/index-DOaSnr2a.css">
   </head>
   <body>
-    <div id="root"><main><h1>Papiha Joharapurkar</h1><nav><a href="/">home</a> <a href="/work">work</a> <a href="/projects">projects</a> <a href="/daily">daily</a> <a href="/socials">socials</a></nav><article><h2>queues!</h2><p><time datetime="2026-11-12">November 12, 2026</time></p><p>I've solved algorithm problems with queues before, but today is the first time I've learned how these are actually implemented in AWS infrastructure. Queues are data structures that embody the FIFO philosophy much like the philosophy of real-life queues: first-in-first-out.</p>
+    <div id="root"><main><p class="daily-byline"><a href="/daily/">papiha joharapurkar</a> / <a href="/daily/">daily logs</a></p><article><h2>queues!</h2><p><time datetime="2026-11-12">November 12, 2026</time></p><p>I've solved algorithm problems with queues before, but today is the first time I've learned how these are actually implemented in AWS infrastructure. Queues are data structures that embody the FIFO philosophy much like the philosophy of real-life queues: first-in-first-out.</p>
 <p></p>
 <p>It turns out this data structure is used in AWS SQS (Simple Queue Service). Here, if there are events from Application A that need to go to Application B, instead of it directly connecting, the items from A can be placed in a SQS. Then Application B will process items from the queue. You might be wondering why?</p>
-<p>This type of service is helpful when needing to make sure both applications (especially B) are not over capacity. Application B will only accept items from the queue if it has finished processing it's current events at its own pace. Then it will accept from the queue and this design keeps both applications from being over capacity and no events are lost! Hurrah!</p></article><p><a href="/daily/">All daily logs</a></p></main></div>
+<p>This type of service is helpful when needing to make sure both applications (especially B) are not over capacity. Application B will only accept items from the queue if it has finished processing it's current events at its own pace. Then it will accept from the queue and this design keeps both applications from being over capacity and no events are lost! Hurrah!</p></article></main></div>
   </body>
 </html>

@@ -34,13 +34,13 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,400;0,500;0,700;1,400&display=swap" />
-    <script type="module" crossorigin src="/assets/index-Bzrhsi_J.js"></script>
+    <script type="module" crossorigin src="/assets/index-Chlg_qze.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/vendor-C_2_LtZj.js">
     <link rel="modulepreload" crossorigin href="/assets/shared-3QGtcaNe.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-CsuLzrfs.css">
+    <link rel="stylesheet" crossorigin href="/assets/index-DOaSnr2a.css">
   </head>
   <body>
-    <div id="root"><main><h1>Papiha Joharapurkar</h1><nav><a href="/">home</a> <a href="/work">work</a> <a href="/projects">projects</a> <a href="/daily">daily</a> <a href="/socials">socials</a></nav><article><h2>how the internet mafia works</h2><p><time datetime="2026-11-03">November 3, 2026</time></p><p>I have been making a ton of progress for my AWS certification exam that is coming up soon and today I covered 2 sections. One about relational databases/caching and the other about the internet web-address mafia, but more officially known as Route 53.</p>
+    <div id="root"><main><p class="daily-byline"><a href="/daily/">papiha joharapurkar</a> / <a href="/daily/">daily logs</a></p><article><h2>how the internet mafia works</h2><p><time datetime="2026-11-03">November 3, 2026</time></p><p>I have been making a ton of progress for my AWS certification exam that is coming up soon and today I covered 2 sections. One about relational databases/caching and the other about the internet web-address mafia, but more officially known as Route 53.</p>
 <p>1) Caching. For AWS to cache RDS, there are two main strategies:</p>
 <ul>
 <li>Lazy loading which is where you can search cache and then on a cache-miss, read from the database and then cache this request so the next time, requests can be read quicker from the cache.</li>
@@ -53,6 +53,6 @@
 <li>It starts at the root DNS server that is organized by multiple organizations (coordinated by ICANN). It doesn't know individual websites, so it will then direct the local DNS server to search for just the .com (TLD) part. </li>
 </ul>
 <p>Then the local DNS server will then ask the TLD DNS server which will return with the address of the SLD DNS server, a name-server (for example Amazon Route 53) that holds records for the SLD (joharapurkar.com). The local DNS server will then route to that server which will return back the actual IP address. This will then be stored in the DNS server's cache and then pass this to the browser which connects to joharapurkar.com using this address.</p>
-<p>I think it's so interesting that there's this 'I know a guy' kind-of-chain that you have to keep following until you get your answer. It's actually surprising that the whole internet works this way and it happens in the background whenever you go to a new web-address. Kudos to the internet mafia.</p></article><p><a href="/daily/">All daily logs</a></p></main></div>
+<p>I think it's so interesting that there's this 'I know a guy' kind-of-chain that you have to keep following until you get your answer. It's actually surprising that the whole internet works this way and it happens in the background whenever you go to a new web-address. Kudos to the internet mafia.</p></article></main></div>
   </body>
 </html>

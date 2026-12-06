@@ -34,18 +34,18 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,400;0,500;0,700;1,400&display=swap" />
-    <script type="module" crossorigin src="/assets/index-Bzrhsi_J.js"></script>
+    <script type="module" crossorigin src="/assets/index-Chlg_qze.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/vendor-C_2_LtZj.js">
     <link rel="modulepreload" crossorigin href="/assets/shared-3QGtcaNe.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-CsuLzrfs.css">
+    <link rel="stylesheet" crossorigin href="/assets/index-DOaSnr2a.css">
   </head>
   <body>
-    <div id="root"><main><h1>Papiha Joharapurkar</h1><nav><a href="/">home</a> <a href="/work">work</a> <a href="/projects">projects</a> <a href="/daily">daily</a> <a href="/socials">socials</a></nav><article><h2>idempotency</h2><p><time datetime="2026-11-15">November 15, 2026</time></p><p>idempotency: processing same request twice should have same effect as processing once</p>
+    <div id="root"><main><p class="daily-byline"><a href="/daily/">papiha joharapurkar</a> / <a href="/daily/">daily logs</a></p><article><h2>idempotency</h2><p><time datetime="2026-11-15">November 15, 2026</time></p><p>idempotency: processing same request twice should have same effect as processing once</p>
 <p>This is a term I have come across a few times over the course of my study. We can take financial transactions as an example to understand this.</p>
 <p>Let's say you have to send a single withdrawal request for 50 bucks. However, behind the scenes, let's say there two attempts that occur, the second being another attempt because in the first attempt there was some situation - a failure or timeout. But this attempt however could re-start running.</p>
 <p>If this happens, then at the end of the withdrawal request, 100$ should not be withdrawn accidentally. The reason why this doesn't happen is that the the second withdrawal could be prevented. One way to prevent this could be to incorporate something like a lookup in a withdrawal-processed table to see if the withdrawal has gone through.</p>
 <p>We would check based on the ID of the transaction, and this is called an idempotency key.</p>
 <p>If the first attempt did not go through, then it will not be logged in the table and then we can ensure that the first attempt was unsuccessful and why the second one will be allowed to process. If a retry with this ID appeared in the table, then it would mean that the first attempt was successful and the second attempt will simply just return the successful response from the first attempt. No matter the amount of retries, the same result should be shown.</p>
-<p>In day to day life, this concept is similar to pressing an elevator button. If you press once or ten times, it will still bring you to your requested floor at the same time.</p></article><p><a href="/daily/">All daily logs</a></p></main></div>
+<p>In day to day life, this concept is similar to pressing an elevator button. If you press once or ten times, it will still bring you to your requested floor at the same time.</p></article></main></div>
   </body>
 </html>

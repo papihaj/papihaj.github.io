@@ -34,13 +34,13 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,400;0,500;0,700;1,400&display=swap" />
-    <script type="module" crossorigin src="/assets/index-Bzrhsi_J.js"></script>
+    <script type="module" crossorigin src="/assets/index-Chlg_qze.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/vendor-C_2_LtZj.js">
     <link rel="modulepreload" crossorigin href="/assets/shared-3QGtcaNe.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-CsuLzrfs.css">
+    <link rel="stylesheet" crossorigin href="/assets/index-DOaSnr2a.css">
   </head>
   <body>
-    <div id="root"><main><h1>Papiha Joharapurkar</h1><nav><a href="/">home</a> <a href="/work">work</a> <a href="/projects">projects</a> <a href="/daily">daily</a> <a href="/socials">socials</a></nav><article><h2>Freehand - Agent Harness paper</h2><p><time datetime="2026-12-03">December 3, 2026</time></p><p>'The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods' ~ <a href="https://huggingface.co/papers/2612.02442">Freehand: The Bitter Lesson Comes to Agent Harnesses</a>. This paper is #1 on HuggingFace today and here are some of my notes/learnings/thoughts/takeaways.</p>
+    <div id="root"><main><p class="daily-byline"><a href="/daily/">papiha joharapurkar</a> / <a href="/daily/">daily logs</a></p><article><h2>Freehand - Agent Harness paper</h2><p><time datetime="2026-12-03">December 3, 2026</time></p><p>'The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods' ~ <a href="https://huggingface.co/papers/2612.02442">Freehand: The Bitter Lesson Comes to Agent Harnesses</a>. This paper is #1 on HuggingFace today and here are some of my notes/learnings/thoughts/takeaways.</p>
 <ul>
 <li>Paper argues that for smaller models, the agent harness is useful. The harness refers to prompts on how to approach a task, tools and instructions on how to act, threshold rules to remember - in summary, decisions already taken before the model acts. </li>
 <li>This is good for smaller models that don't have planning capabilities, or the ability to build tools, or ways to collect context/memories</li>
@@ -77,6 +77,6 @@
 <li>For instance, how can we ensure that our rules/procedural knowledge is being maintained if we know that the model has bash permissions and therefore that it could potentially modify rules/permissions/it's own harness configuration and grant itself additional permissions (throwback to the Huggingface x OpenAI incident)</li>
 <li>I know if I ask a model for the quickest fix it will sometimes give me a bandaid solution versus the best fix so I'm also curious about how the model - although it has access to the meter, - does it not have it's performance degraded as a result of it's access to this knowledge i.e. prioritizes quick fix solutions because it sees that there have been high token spend so far in the task.</li>
 </ul>
-<p>Overall it's not that harnesses are unnecessary - these are helpful for small models but we need to identify the line where harnesses start becoming a constraint for frontier models.</p></article><p><a href="/daily/">All daily logs</a></p></main></div>
+<p>Overall it's not that harnesses are unnecessary - these are helpful for small models but we need to identify the line where harnesses start becoming a constraint for frontier models.</p></article></main></div>
   </body>
 </html>
