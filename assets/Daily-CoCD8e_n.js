@@ -1,5 +1,5 @@
 const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/NoteMarkdown-CNq7UFMP.js","assets/vendor-C_2_LtZj.js"])))=>i.map(i=>d[i]);
-import{_ as M}from"./index-BIw4nNIb.js";import{r as p,j as e,L as k,d as W}from"./vendor-C_2_LtZj.js";import{u as L,P as E}from"./shared-3QGtcaNe.js";const F=`---
+import{_ as M}from"./index-BOP8OQxB.js";import{r as p,j as e,L as k,d as W}from"./vendor-C_2_LtZj.js";import{u as L,P as E}from"./shared-3QGtcaNe.js";const F=`---
 date: 2026-11-02
 tags:
   - aws-exam
@@ -130,7 +130,7 @@ tags:
 ---
 By a random fluke, I came across this essay today written by Rich Sutton called [The Bitter Lesson](http://www.incompleteideas.net/IncIdeas/BitterLesson.html). It's interesting, I [read a paper](https://joharapurkar.com/daily/freehand-agent-harness-paper) with the title referencing this essay a few days ago but didn't make the connection until today.
 
-This essays says that general methods that scale with computation are most efficient in the long run due to Moore's Law compared to systems incorporating handcrafted rules and human knowledge. While we are building/researching, we often think of computation as constant but Moore's Law keeps ensuring more and more computation will be available. Therefore, building as you currently think does not work in the long run - only in the short term. The essay cites Deep Blue beating Kasparov in 1997 with search algorithms, but not human-coded knowledge about chess. 
+This essays says that general methods that scale with computation are most efficient in the long run due to Moore's Law compared to systems with handcrafted rules and human knowledge. While we are building/researching, we often think of computation as constant but Moore's Law keeps ensuring more and more computation will be available. Therefore, building as you currently think does not work in the long run - only in the short term. The essay cites Deep Blue beating Kasparov in 1997 with search algorithms, but not human-coded knowledge about chess. 
 
 This essay is from 2019 but this quote is a relevant observation for today: 
 
