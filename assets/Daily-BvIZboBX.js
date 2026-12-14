@@ -1,5 +1,5 @@
 const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/NoteMarkdown-Bbxdm3lN.js","assets/vendor-DspkyAdj.js"])))=>i.map(i=>d[i]);
-import{_ as M}from"./index-DOdpuK6f.js";import{r as w,j as e,L as k,d as W}from"./vendor-DspkyAdj.js";import{u as L,P as F}from"./shared-DK8hWVAk.js";const E=`---
+import{_ as M}from"./index-gwuayhKU.js";import{r as w,j as e,L as k,d as W}from"./vendor-DspkyAdj.js";import{u as L,P as F}from"./shared-DK8hWVAk.js";const E=`---
 date: 2026-11-02
 tags:
   - aws-exam
@@ -747,6 +747,7 @@ This type of service is helpful when needing to make sure both applications (esp
 date: 2026-12-14
 tags:
   - probability
+  - statistics
 ---
 This is a cool paradox - the main idea is that you could have an overall trend that points to the *opposite* way compared to the granular trends you were to see if you were to stratify/slice and dice your data, which pulls in the contrasting direction.
 
