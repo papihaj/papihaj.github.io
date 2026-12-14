@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <script>
+      // Restore path encoded by 404.html redirect for GitHub Pages SPA routing.
+      (function (l) {
+        if (l.search[1] === '/') {
+          var decoded = l.search.slice(1).split('&').map(function (s) {
+            return s.replace(/~and~/g, '&');
+          });
+          window.history.replaceState(
+            null, null,
+            decoded.shift() + (decoded.length ? '?' + decoded.join('&') : '') + l.hash
+          );
+        }
+      }(window.location));
+    </script>
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=3" />
+    <link rel="icon" href="/favicon.ico?v=3" sizes="any" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>simpson's paradox | Papiha Joharapurkar</title>
+    <meta name="description" content="This is a cool paradox the main idea is that you could have an overall trend that points to the opposite way compared to the granular trends you were to…" />
+    <link rel="canonical" href="https://joharapurkar.com/daily/simpson-s-paradox/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Papiha Joharapurkar" />
+    <meta property="og:title" content="simpson's paradox | Papiha Joharapurkar" />
+    <meta property="og:description" content="This is a cool paradox the main idea is that you could have an overall trend that points to the opposite way compared to the granular trends you were to…" />
+    <meta property="og:url" content="https://joharapurkar.com/daily/simpson-s-paradox/" />
+    <meta property="article:published_time" content="2026-12-14" />
+    <meta name="twitter:card" content="summary" />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"Person","@id":"https://joharapurkar.com/#person","name":"Papiha Joharapurkar","url":"https://joharapurkar.com/","jobTitle":"Data Scientist","worksFor":{"@type":"Organization","name":"Sanofi"},"sameAs":["https://github.com/papihaj","https://www.linkedin.com/in/papihaj/","https://www.tiktok.com/@yapswithpaps","https://www.instagram.com/yapswithpaps/","https://x.com/papihaj","https://papihaj.substack.com/"]},{"@context":"https://schema.org","@type":"BlogPosting","headline":"simpson's paradox","datePublished":"2026-12-14","dateModified":"2026-12-14","url":"https://joharapurkar.com/daily/simpson-s-paradox/","mainEntityOfPage":"https://joharapurkar.com/daily/simpson-s-paradox/","author":{"@id":"https://joharapurkar.com/#person"},"publisher":{"@id":"https://joharapurkar.com/#person"}}]</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,400;0,500;0,700;1,400&display=swap" />
+    <script type="module" crossorigin src="/assets/index-DOdpuK6f.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/vendor-DspkyAdj.js">
+    <link rel="modulepreload" crossorigin href="/assets/shared-DK8hWVAk.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-CFa6xu8S.css">
+  </head>
+  <body>
+    <div id="root"><main><p class="daily-byline"><a href="/daily/">papiha joharapurkar</a> / <a href="/daily/">daily logs</a></p><article><h2>simpson's paradox</h2><p><time datetime="2026-12-14">December 14, 2026</time></p><p>This is a cool paradox - the main idea is that you could have an overall trend that points to the *opposite* way compared to the granular trends you were to see if you were to stratify/slice and dice your data, which pulls in the contrasting direction.</p>
+<p>This is an example case I came across from a [Sequoia article](https://articles.sequoiacap.com/metrics-mix-shift ). For instance, if you have a product and at Timepoint 1-&gt; it's daily active users (DAU) could be 10 minutes in US and 5 minutes in ROW. There could be a different share of amount of customers, so 80% of customers are from US and 20% from ROW. Here, time spent per DAU is (0.2 x 5) + (0.8 x 10) = 9</p>
+<p>At Timepoint 2, these DAU times could stay the same but weightage for the countries users are from could change so that ROW has 80% and US has 20%. Here, time spent per DAU is (0.8 x 5) + (0.2 x 10) = 6. Although only the weightage of users based on country changed, the metric of average time spent per DAU decreased from 9 to 6. This is referred to a <strong>mix shift.</strong></p>
+<p>Here, the average within each country slice stays the same, but it could be that the average within each country increases but the overall average still drops due to the mix-shift. This phenomenon is <strong>Simpson's paradox.</strong></p>
+<p>This is not in the case provided, but let's say time spent increases by 1 in each.  If we assume same weightage as in the last example, we get the following calculation metric instead: (0.8 x 6) + (0.2 x 11) = 7. This time per DAU is still less than before although time spent increases. Fascinating!</p></article></main></div>
+  </body>
+</html>
