@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <script>
+      // Restore path encoded by 404.html redirect for GitHub Pages SPA routing.
+      (function (l) {
+        if (l.search[1] === '/') {
+          var decoded = l.search.slice(1).split('&').map(function (s) {
+            return s.replace(/~and~/g, '&');
+          });
+          window.history.replaceState(
+            null, null,
+            decoded.shift() + (decoded.length ? '?' + decoded.join('&') : '') + l.hash
+          );
+        }
+      }(window.location));
+    </script>
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=3" />
+    <link rel="icon" href="/favicon.ico?v=3" sizes="any" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>tabular foundation models | Papiha Joharapurkar</title>
+    <meta name="description" content="I wrote a previous blog about foundation models on the uprise compared to traditional ML models." />
+    <link rel="canonical" href="https://joharapurkar.com/daily/tabular-foundation-models/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Papiha Joharapurkar" />
+    <meta property="og:title" content="tabular foundation models | Papiha Joharapurkar" />
+    <meta property="og:description" content="I wrote a previous blog about foundation models on the uprise compared to traditional ML models." />
+    <meta property="og:url" content="https://joharapurkar.com/daily/tabular-foundation-models/" />
+    <meta property="article:published_time" content="2026-12-20" />
+    <meta name="twitter:card" content="summary" />
+    <script type="application/ld+json">[{"@context":"https://schema.org","@type":"Person","@id":"https://joharapurkar.com/#person","name":"Papiha Joharapurkar","url":"https://joharapurkar.com/","jobTitle":"Data Scientist","worksFor":{"@type":"Organization","name":"Sanofi"},"sameAs":["https://github.com/papihaj","https://www.linkedin.com/in/papihaj/","https://www.tiktok.com/@yapswithpaps","https://www.instagram.com/yapswithpaps/","https://x.com/papihaj","https://papihaj.substack.com/"]},{"@context":"https://schema.org","@type":"BlogPosting","headline":"tabular foundation models","datePublished":"2026-12-20","dateModified":"2026-12-20","url":"https://joharapurkar.com/daily/tabular-foundation-models/","mainEntityOfPage":"https://joharapurkar.com/daily/tabular-foundation-models/","author":{"@id":"https://joharapurkar.com/#person"},"publisher":{"@id":"https://joharapurkar.com/#person"}}]</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,400;0,500;0,700;1,400&display=swap" />
+    <script type="module" crossorigin src="/assets/index-BNx3sXPx.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/vendor-DspkyAdj.js">
+    <link rel="modulepreload" crossorigin href="/assets/shared-DK8hWVAk.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-CFa6xu8S.css">
+  </head>
+  <body>
+    <div id="root"><main><p class="daily-byline"><a href="/daily/">papiha joharapurkar</a> / <a href="/daily/">daily logs</a></p><article><h2>tabular foundation models</h2><p><time datetime="2026-12-20">December 20, 2026</time></p><p>I wrote a previous blog about foundation models on the uprise compared to traditional ML models. I wanted to go into tabular foundation models (TFM) more within this blog. I also did a tiny experiment towards the end so keep reading till the end!</p>
+<p>As industry/enterprise stores a lot of data in structured tables and I think we'll see a lot more of these models being used in the near future. Some benchmarks already showing it's better than tree based models such as XGBoost e.g. The <a href="https://huggingface.co/spaces/TabArena/leaderboard?__theme=system&amp;entrants=open">TabArena Leaderboard </a> shows this -&gt;</p>
+<p>TFM's are models akin to LLM's but built for working with structured data such as in tables.</p>
+<p>The way these models have been built is actually with synthetic data with structural causal models (SCM) behind the scenes. It's a cool case for synthetic data being used where you can use models to develop data to model different relationships, with missing data, noise in data, etc. This all means you can actually engineer what data relationships is taught to the model. Further we can be more certain that when a TFM does well, it's not because it has seen the data before i.e. not in-sample data, and therefore our metrics will be more trustable. Right now we have just tabular foundation models being released by labs, but I think a cool area of exploration could be domain specific tabular foundation models.</p>
+<p>When you are working with these models, you have your trained and test rows provided as a prompt. The training data is going through the attention-stages which enables the model to develops row-embeddings. The final transformer will then compare the test row's embedding with the test rows and use that to predict the label. There is no gradient changes - this is just in-context learning!</p>
+<p>What's cool is that behind the scenes, the model is developing the embeddings based on attention from both rows and columns.  This is different than just copying from a table and inserting as context into a LLM.</p>
+<p><strong>Experiment Results</strong> Now the fun part! Here's the experiment I plugged earlier. I was curious as to the results of a TFM versus a trained model so I found a clinical trial dataset called TrialBench that has already been processed for modeling e.g. authors have drop columns, done train/test split, etc. One of the datasets is on clinical trial reasons for stopping i.e. success, poor enrollment, safety and efficacy issues, other reasons.</p>
+<p>I did a teensy tiny test to compare between XGBoost and TabFM with the original dataset provided by study authors. I didn't do any further modifications just so I can compare results with the original model. It's interesting that AUC/F1 scores overall were higher for TabFM compared to the XGBoost/models chosen by the paper. Maybe scores would be higher if additional feature engineering (definitely recommended even with using TFM!) was implemented or dimensionality reduction to reduce features, etc but these are promising signs. I suspect TFM's will be on the rise in usage from now on.</p>
+<p>| Phase | Macro F1 |             |       | Macro AUC |             |             | Accuracy |             |             | | ----- | -------- | ----------- | ----- | --------- | ----------- | ----------- | -------- | ----------- | ----------- | | Paper | XGBoost  | TabFM       | Paper | XGBoost   | TabFM       | Paper       | XGBoost  | TabFM       |             | | 1     | 0.203    | ==🟡0.339== | 0.341 | 0.560     | ==🟡0.644== | ==🟡0.677== | 0.616    | 0.476       | 0.420       | | 2     | 0.151    | ==🟡0.394== | 0.416 | 0.563     | ==🟡0.660== | 0.702       | 0.431    | 0.463       | ==🟡0.470== | | 3     | 0.197    | ==🟡0.406== | 0.445 | 0.558     | ==🟡0.677== | 0.725       | 0.452    | 0.508       | ==🟡0.515== | | 4     | 0.169    | ==🟡0.280== | 0.296 | 0.471     | ==🟡0.552== | 0.594       | 0.433    | ==🟡0.488== | 0.444       |</p>
+<ul>
+<li>Accuracy = right labels being predicted</li>
+<li>F1 = precision + recall harmonious mean</li>
+<li>AUC = area under curve for ROC curve which plots True Positive Rate by False Positive Rate. </li>
+</ul>
+<p>References: https://research.google/blog/introducing-tabfm-a-zero-shot-foundation-model-for-tabular-data/ https://www.nature.com/articles/s41597-025-05680-8</p></article></main></div>
+  </body>
+</html>
