@@ -1,5 +1,5 @@
 const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/NoteMarkdown-dQ_ETHgt.js","assets/vendor-DspkyAdj.js"])))=>i.map(i=>d[i]);
-import{_ as q}from"./index-Dgvz2eLx.js";import{r as f,j as e,L as k,d as W}from"./vendor-DspkyAdj.js";import{u as j,P as B}from"./shared-DK8hWVAk.js";const N=`---
+import{_ as q}from"./index-C9emZcEP.js";import{r as f,j as e,L as k,d as W}from"./vendor-DspkyAdj.js";import{u as j,P as B}from"./shared-DK8hWVAk.js";const N=`---
 date: 2026-11-02
 tags:
   - aws-exam
@@ -831,13 +831,12 @@ Now the fun part! Here's the experiment I plugged earlier. I was curious as to t
 
 I did a teensy tiny test to compare between XGBoost and TabFM with the original dataset provided by study authors. I didn't do any further modifications just so I can compare results with the original model. It's interesting that AUC/F1 scores overall were higher for TabFM compared to the XGBoost/models chosen by the paper. Maybe scores would be higher if additional feature engineering (definitely recommended even with using TFM!) was implemented or dimensionality reduction to reduce features, etc but these are promising signs. I suspect TFM's will be on the rise in usage from now on. 
 
-| Phase | Macro F1 |             |       | Macro AUC |             |             | Accuracy |             |             |
-| ----- | -------- | ----------- | ----- | --------- | ----------- | ----------- | -------- | ----------- | ----------- |
-| Paper | XGBoost  | TabFM       | Paper | XGBoost   | TabFM       | Paper       | XGBoost  | TabFM       |             |
-| 1     | 0.203    | ==🟡0.339== | 0.341 | 0.560     | ==🟡0.644== | ==🟡0.677== | 0.616    | 0.476       | 0.420       |
-| 2     | 0.151    | ==🟡0.394== | 0.416 | 0.563     | ==🟡0.660== | 0.702       | 0.431    | 0.463       | ==🟡0.470== |
-| 3     | 0.197    | ==🟡0.406== | 0.445 | 0.558     | ==🟡0.677== | 0.725       | 0.452    | 0.508       | ==🟡0.515== |
-| 4     | 0.169    | ==🟡0.280== | 0.296 | 0.471     | ==🟡0.552== | 0.594       | 0.433    | ==🟡0.488== | 0.444       |
+| Phase | Paper F1 | XGBoost F1 | TabFM F1    | Paper AUC | XGBoost AUC | TabFM AUC   | Paper accuracy | XGBoost accuracy | TabFM accuracy |
+| ----- | -------- | ---------- | ----------- | --------- | ----------- | ----------- | -------------- | ---------------- | -------------- |
+| 1     | 0.203    | 0.339      | ==🟡0.341== | 0.560     | 0.644       | ==🟡0.677== | ==🟡0.616==    | 0.476            | 0.420          |
+| 2     | 0.151    | 0.394      | ==🟡0.416== | 0.563     | 0.660       | ==🟡0.702== | 0.431          | 0.463            | ==🟡0.470==    |
+| 3     | 0.197    | 0.406      | ==🟡0.445== | 0.558     | 0.677       | ==🟡0.725== | 0.452          | 0.508            | ==🟡0.515==    |
+| 4     | 0.169    | 0.280      | ==🟡0.296== | 0.471     | 0.552       | ==🟡0.594== | 0.433          | ==🟡0.488==      | 0.444          |
 - Accuracy = right labels being predicted
 - F1 = precision + recall harmonious mean
 - AUC = area under curve for ROC curve which plots True Positive Rate x False Positive Rate. 
