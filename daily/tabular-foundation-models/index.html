@@ -34,13 +34,13 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,400;0,500;0,700;1,400&display=swap" />
-    <script type="module" crossorigin src="/assets/index-BNx3sXPx.js"></script>
+    <script type="module" crossorigin src="/assets/index-DY4x9Y-X.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/vendor-DspkyAdj.js">
     <link rel="modulepreload" crossorigin href="/assets/shared-DK8hWVAk.js">
     <link rel="stylesheet" crossorigin href="/assets/index-CFa6xu8S.css">
   </head>
   <body>
-    <div id="root"><main><p class="daily-byline"><a href="/daily/">papiha joharapurkar</a> / <a href="/daily/">daily logs</a></p><article><h2>tabular foundation models</h2><p><time datetime="2026-12-20">December 20, 2026</time></p><p>I wrote a previous blog about foundation models on the uprise compared to traditional ML models. I wanted to go into tabular foundation models (TFM) more within this blog. I also did a tiny experiment towards the end so keep reading till the end!</p>
+    <div id="root"><main><p class="daily-byline"><a href="/daily/">papiha joharapurkar</a> / <a href="/daily/">daily logs</a></p><article><h2>tabular foundation models</h2><p><time datetime="2026-12-20">December 20, 2026</time></p><p>I wrote a previous <a href="https://joharapurkar.com/daily/from-xgboost-to-foundation-models">blog about foundation models</a> on the uprise compared to traditional ML models. I wanted to go into tabular foundation models (TFM) more within this blog. I also did a tiny experiment towards the end so keep reading till the end!</p>
 <p>As industry/enterprise stores a lot of data in structured tables and I think we'll see a lot more of these models being used in the near future. Some benchmarks already showing it's better than tree based models such as XGBoost e.g. The <a href="https://huggingface.co/spaces/TabArena/leaderboard?__theme=system&amp;entrants=open">TabArena Leaderboard </a> shows this -&gt;</p>
 <p>TFM's are models akin to LLM's but built for working with structured data such as in tables.</p>
 <p>The way these models have been built is actually with synthetic data with structural causal models (SCM) behind the scenes. It's a cool case for synthetic data being used where you can use models to develop data to model different relationships, with missing data, noise in data, etc. This all means you can actually engineer what data relationships is taught to the model. Further we can be more certain that when a TFM does well, it's not because it has seen the data before i.e. not in-sample data, and therefore our metrics will be more trustable. Right now we have just tabular foundation models being released by labs, but I think a cool area of exploration could be domain specific tabular foundation models.</p>

@@ -1,5 +1,5 @@
 const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/NoteMarkdown-Bbxdm3lN.js","assets/vendor-DspkyAdj.js"])))=>i.map(i=>d[i]);
-import{_ as q}from"./index-BNx3sXPx.js";import{r as f,j as e,L as k,d as W}from"./vendor-DspkyAdj.js";import{u as j,P as B}from"./shared-DK8hWVAk.js";const N=`---
+import{_ as q}from"./index-DY4x9Y-X.js";import{r as f,j as e,L as k,d as W}from"./vendor-DspkyAdj.js";import{u as j,P as B}from"./shared-DK8hWVAk.js";const N=`---
 date: 2026-11-02
 tags:
   - aws-exam
@@ -813,7 +813,7 @@ tags:
   - models
   - machine-learning
 ---
-I wrote a previous blog about foundation models on the uprise compared to traditional ML models. I wanted to go into tabular foundation models (TFM) more within this blog. I also did a tiny experiment towards the end so keep reading till the end! 
+I wrote a previous [blog about foundation models](https://joharapurkar.com/daily/from-xgboost-to-foundation-models) on the uprise compared to traditional ML models. I wanted to go into tabular foundation models (TFM) more within this blog. I also did a tiny experiment towards the end so keep reading till the end! 
 
 As industry/enterprise stores a lot of data in structured tables and I think we'll see a lot more of these models being used in the near future. Some benchmarks already showing it's better than tree based models such as XGBoost e.g. The [TabArena Leaderboard ](https://huggingface.co/spaces/TabArena/leaderboard?__theme=system&entrants=open) shows this -> 
 ![[Pasted image 20261220205558.png|533]]
