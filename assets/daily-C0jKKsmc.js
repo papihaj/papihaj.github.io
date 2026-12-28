@@ -1,5 +1,4 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/NoteMarkdown-DypRWKT5.js","assets/vendor-CeW33LNd.js"])))=>i.map(i=>d[i]);
-import{_ as C}from"./index--7pIKUje.js";import{d as q,r as p,j as e,L as b}from"./vendor-CeW33LNd.js";import{u as T,P as M}from"./shared-DTiPBybe.js";const B=`---
+const g=`---
 date: 2026-11-02
 tags:
   - aws-exam
@@ -20,7 +19,7 @@ I think it's interesting to learn even though I don't directly work with these d
 Something super interesting (in this context atleast) that I learned today is that a load balancer will use its certificate to decrypt HTTPS traffic so the instance behind it will not have to work on that and just simply will receive the plain HTTP request instead. Hurrah! 
 
 
-`,F=`---
+`,p=`---
 date: 2026-12-03
 tags:
   - agents
@@ -62,7 +61,7 @@ Thoughts
 - For instance, how can we ensure that our rules/procedural knowledge is being maintained if we know that the model has bash permissions and therefore that it could potentially modify rules/permissions/it's own harness configuration and grant itself additional permissions (throwback to the Huggingface x OpenAI incident)
 - I know if I ask a model for the quickest fix it will sometimes give me a bandaid solution versus the best fix so I'm also curious about how the model - although it has access to the meter, - does it not have it's performance degraded as a result of it's access to this knowledge i.e. prioritizes quick fix solutions because it sees that there have been high token spend so far in the task.
 
-Overall it's not that harnesses are unnecessary - these are helpful for small models but we need to identify the line where harnesses start becoming a constraint for frontier models. `,W=`---
+Overall it's not that harnesses are unnecessary - these are helpful for small models but we need to identify the line where harnesses start becoming a constraint for frontier models. `,f=`---
 date: 2026-11-08
 tags:
   - thoughts
@@ -80,7 +79,7 @@ When I look at these posters, it's usually a mix of a few things:
 - More is more 
 
 I think less clutter and direction for specific art styles could have the biggest gains for the average person using these tools. Wishing everyone a happy Diwali and all of you a year ahead full of prosperity and good health and all good things! 
-`,N=`---
+`,y=`---
 date: 2026-11-01
 tags:
   - python
@@ -95,7 +94,7 @@ tags:
 		- if updating global variable inside function, need to explicitly state global keyword to make the outer global variable update 
 	- **built-in** - names preassigned in Python i.e. min/max 
 		- can actually be overwritten with custom functions, so need to be careful to not do that! (I did not know this actually)
-- the order is important, it tells you order in which the rules are applied `,z=`---
+- the order is important, it tells you order in which the rules are applied `,w=`---
 date: 2026-11-05
 tags:
   - aws-exam
@@ -122,7 +121,7 @@ Therefore, the tier of the AWS storage solution you pick will be dependent on ho
 
 
 
-`,E=`---
+`,b=`---
 date: 2026-12-07
 tags:
   - agents
@@ -137,7 +136,7 @@ This essay is from 2019 but this quote is a relevant observation for today:
 > [!Quote]
 > "The bitter lesson is based on the historical observations that 1) AI researchers have often tried to build knowledge into their agents, 2) this always helps in the short term, and is personally satisfying to the researcher, but 3) in the long run it plateaus and even inhibits further progress, and 4) **breakthrough progress eventually arrives by an opposing approach based on scaling computation by search and learning."**
 
-I think the main takeaways, especially for people working with agents, is that we should be looking at how we can avoid baking human knowledge into our agent systems. It'll help in short term, but not in the long term.  `,O=`---
+I think the main takeaways, especially for people working with agents, is that we should be looking at how we can avoid baking human knowledge into our agent systems. It'll help in short term, but not in the long term.  `,v=`---
 date: 2026-11-27
 tags:
   - agents
@@ -173,7 +172,7 @@ The LLM is the main brain - the reasoning agent and the degree to which it has c
 ![[Pasted image 20261127185946.png|489]]
 
 
-`,R=`---
+`,_=`---
 date: 2026-11-06
 tags:
   - evals
@@ -191,7 +190,7 @@ To capture these metrics, we must collect traces (i.e. step records, tool calls,
 Overall, evaluations matter greatly and must be a key counterpart to building agentic systems, not an afterthought. 
 
 
-`,H=`---
+`,k=`---
 date: 2026-11-11
 tags:
   - thoughts
@@ -206,7 +205,7 @@ I heard in a podcast that after the camera was invented, it was used initially f
 
 With every era of a new technology being introduced, there will be time needed for it to diffuse into the economy. With AI just being introduced, there's still years and years of exploration of AI being applied. In this world of AI, where everything is new and all of us learning to figure out how to work - then it remains that the biggest challenge would be our imaginations and figuring out how AI can be made helpful in every part of the world. 
 
-In my work, I think about how even though we have agents today that we have created to mimic or replicate how humans work (similar to how early film captured theatre-style) maybe in the next phase, that will change. Maybe we'll identify new ways for agents to work that are more well-suited for agents and less for humans. There's still so much innovation to be had I think. `,G=`---
+In my work, I think about how even though we have agents today that we have created to mimic or replicate how humans work (similar to how early film captured theatre-style) maybe in the next phase, that will change. Maybe we'll identify new ways for agents to work that are more well-suited for agents and less for humans. There's still so much innovation to be had I think. `,I=`---
 date: 2026-09-25
 tags:
   - algorithms
@@ -219,7 +218,7 @@ I solved a variation of this [problem](https://python-forum.io/thread-32120.html
 def what_program_should_do(word:str) -> str | None:
 \`\`\`
 
-`,U=`---
+`,x=`---
 date: 2026-11-04
 tags:
   - aws-exam
@@ -239,14 +238,14 @@ Here's an aggregate summary of many days topics on how your architecture flow wo
 - Then the request will go back to your private subnet and then ELB and then back to the end-user 
 ![[Pasted image 20261104105551.png|441]]
 
-`,X=`---
+`,T=`---
 date: 2026-10-03
 tags:
   - bayesian
 ---
 I picked up a Bayesian Statistics textbook. It's common in everyday life to collect data to support our existing beliefs. Rather, the Bayesian approach starts with a prior belief, then assessing the data, and then most importantly, updating those beliefs based on how well your hypothesis explains the data. Evaluating competing hypotheses can help you update beliefs based on those hypotheses with greater probabilities. 
 A bit untechnical for a daily-learning but hey ho, it be that way sometimes. 
-`,Y=`---
+`,A=`---
 date: 2026-11-07
 tags:
   - systems-design
@@ -264,7 +263,7 @@ The first chapter focuses on Reliable, Scalable and Maintainable Applications an
 - Maintainability: As different people work on the system, they should be able to work productively regardless if it's maintenance of current work or adapting to new use cases 
 
 That's all for today! Happy Diwali! 
-`,Q=`---
+`,P=`---
 date: 2026-11-29
 tags:
   - agents
@@ -310,7 +309,7 @@ Evaluator-optimizer
 - This is good for when you need to make sure your output is optimized i.e. code can be reviewed by another agent and optimized until final code output is of high quality 
 ![[Pasted image 20261129190848.png|579]]
 
-Your system could involve a combination of these design patterns e.g. one part is orchestrator-workflow and another is prompt chaining and these separate parts could be executed in parallel. `,$=`---
+Your system could involve a combination of these design patterns e.g. one part is orchestrator-workflow and another is prompt chaining and these separate parts could be executed in parallel. `,S=`---
 date: 2026-11-25
 tags:
   - aws-exam
@@ -354,7 +353,7 @@ Overall, it's great to understand these topics at a high-level and although the 
 
 ![[Pasted image 20261125095434.png|252]]
 (notes while studying for exam!)
-`,V=`---
+`,L=`---
 date: 2026-10-31
 tags:
   - tools
@@ -383,7 +382,7 @@ Here are some foundational terms:
 	- Shares the kernel of it's host so if it ever needs a separate kernel/host, then the host has to change. 
 - Orchestration (i.e. ECS/Kubernetes/Docker Swarm) can be useful for scheduling, removing failed containers, spreading work, scaling processes. 
 
-`,K=`---
+`,D=`---
 date: 2026-11-20
 tags:
   - aws-exam
@@ -404,7 +403,7 @@ There's an ungodly amount of options:
 5) dedicated hosts - you can have an entire server to yourself, hurrah! 
 6) dedicated instance - you get an instance but cannot control the server location. 
 7) capacity reservation - you get on-demand capacity but you are billed regardless if you use or not. tied to a single availability zone. 
-`,Z=`---
+`,C=`---
 date: 2026-11-09
 tags:
   - aws-exam
@@ -416,7 +415,7 @@ ECS runs on a cluster which means that ECS decides where the tasks will go i.e. 
 - Fargate: serverless
 
 
-`,J=`---
+`,q=`---
 date: 2026-11-14
 tags:
   - aws-exam
@@ -436,7 +435,7 @@ For 5XX, we have:
 - 500 = internal service error
 - 502 = bad gateway which means backend sent wrong response 
 - 503 = service unavailable
-- 504 = timeout i.e. in API gateway, you will timeout after 29 seconds`,ee=`---
+- 504 = timeout i.e. in API gateway, you will timeout after 29 seconds`,W=`---
 date: 2026-12-04
 tags:
   - thoughts
@@ -458,7 +457,7 @@ I also agree that to be better at working with AI, you have to digest from a wid
 
 
 
-`,te=`---
+`,B=`---
 date: 2026-09-23
 tags:
   - machine-learning
@@ -469,7 +468,7 @@ A helpful resource while reviewing my fundamentals is this course Deep Learning 
 
 And late last night I finally was able to do it! My notebook has some pretty scrappy manual learning-rate logging but happy to have done it all with my brain. Next, I will be reviewing the lectures for logistic regression! On and forwards!  
 
-![[Pasted image 20260924191300.png|492]]`,ae=`---
+![[Pasted image 20260924191300.png|492]]`,F=`---
 date: 2026-12-17
 tags:
   - machine-learning
@@ -503,7 +502,7 @@ What is needed for a foundation model to be helpful? ([Reference here](https://s
 2) Patterns need to exist in the data so it can be learned by model
 3) Downstream tasks for representations needed learned by foundation model to recoup costs of training 
 
-What's most interesting is the parallel rise in tabular foundation models - I'll be going into [this](https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model) in the next blog! Stay tuned :)  `,ne=`---
+What's most interesting is the parallel rise in tabular foundation models - I'll be going into [this](https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model) in the next blog! Stay tuned :)  `,M=`---
 date: 2026-11-03
 tags:
   - aws-exam
@@ -525,7 +524,7 @@ Well, your browser has to first check your stub-resolver whether the website has
 
 Then the local DNS server will then ask the TLD DNS server which will return with the address of the SLD DNS server, a name-server (for example Amazon Route 53) that holds records for the SLD (joharapurkar.com). The local DNS server will then route to that server which will return back the actual IP address. This will then be stored in the DNS server's cache and then pass this to the browser which connects to joharapurkar.com using this address.
 
-I think it's so interesting that there's this 'I know a guy' kind-of-chain that you have to keep following until you get your answer. It's actually surprising that the whole internet works this way and it happens in the background whenever you go to a new web-address. Kudos to the internet mafia. `,oe=`---
+I think it's so interesting that there's this 'I know a guy' kind-of-chain that you have to keep following until you get your answer. It's actually surprising that the whole internet works this way and it happens in the background whenever you go to a new web-address. Kudos to the internet mafia. `,j=`---
 date: 2026-11-15
 tags:
   - aws-exam
@@ -543,7 +542,7 @@ We would check based on the ID of the transaction, and this is called an idempot
 If the first attempt did not go through, then it will not be logged in the table and then we can ensure that the first attempt was unsuccessful and why the second one will be allowed to process. If a retry with this ID appeared in the table, then it would mean that the first attempt was successful and the second attempt will simply just return the successful response from the first attempt. No matter the amount of retries, the same result should be shown. 
 
 In day to day life, this concept is similar to pressing an elevator button. If you press once or ten times, it will still bring you to your requested floor at the same time. 
-`,se=`---
+`,z=`---
 date: 2026-11-13
 tags:
   - aws-exam
@@ -562,7 +561,7 @@ There's some limits that have to be known for the exam:
 - concurrent executions are 1000 (but these can be increased)
 
 Eagerly looking forward to the day where I do not have to recite temporary storage size limits for Lambda functions or have to know concurrency limits at the top of my head or memorize the fields in a CloudFormation doc. Did you know AWS has services such as CloudFront, CloudFormation, CloudWatch and CloudTrail? Their naming is on par with OpenAI's earlier model naming strategy 😆
-`,ie=`---
+`,E=`---
 date: 2026-12-05
 tags:
   - agents
@@ -573,7 +572,7 @@ Today I was deep-diving into research for harnesses and context engineering. I c
 
 I keep seeing this idea reiterated across the board that minimalistic harnesses are key for reducing context bloat and to give control back to the model - goes along with this [paper I read](https://joharapurkar.com/daily/freehand-agent-harness-paper) a couple days ago (the Freehand harness was actually >> Pi in that paper). Since open source models are so strong now, I think it's a good time to revisit my harness and I also like not having to be tied to a single provider. I'll be doing my experiments and reporting back, after I do an [ōsōji](https://www.japanhouselondon.uk/read-and-watch/osoji-how-japan-makes-a-fresh-start-at-new-year/) of my skills and plugins.
 
-`,re=`---
+`,O=`---
 date: 2026-10-10
 tags:
   - machine-learning
@@ -595,7 +594,7 @@ According to the [matmul documentation with numpy](), if the first argument is 1
 This means depending on the order, the numpy shape of the weights will change and it could be shaped as a row or as a column. So what we can do is do the dot product of X @ weights which means this is interpreted like (m,2) @ (2,1). This will work! The output shape is (m,) with one prediction per student, and b can be added to each.
 If it was the other way around with (1,2) @ (m,2) here the inner dimensions do not match, and numpy will throw an error. 
 
-`,le=`---
+`,R=`---
 tags:
   - probability
   - machine-learning
@@ -608,7 +607,7 @@ Lots of learnings today:
 
 2) Weighted probabilities. I tried a weighted-probability [puzzle](https://leetcode.com/problems/random-pick-with-weight/) today which was definitely challenging. I understand the way to solve these problems in general is to take the number of possible outcomes and ascribe probabilities for the range depending on the problem. This problem in particular requires you to compute prefix sums so this means it's probability of it or a number below it is equal to it's prefix sum over sum of all numbers. You then are asked to return an index - and if you randomly generate a number in the range of the prefix-sum total, you can identify which index would be returned. This type of thinking is something I understand now and will further develop. 
 3) Started using Muse. Hehe I call mine Rocky. 
-[![Rocky amaze - “Fist My Bump!” - Project Hail Mary Andy Weir T-Shirt|403](https://images.teepublic.com/derived/production/designs/79318467_0/1756103300/i_p:c_ffffff,s_630,q_90.jpg)](https://www.google.com/url?sa=t&source=web&rct=j&url=https%3A%2F%2Fwww.teepublic.com%2Ft-shirt%2F79318467-rocky-amaze-fist-my-bump-project-hail-mary-andy-we&ved=0CBYQjRxqFwoTCKCfz9iIiZcDFQAAAAAdAAAAABA5&opi=89978449)`,he=`---
+[![Rocky amaze - “Fist My Bump!” - Project Hail Mary Andy Weir T-Shirt|403](https://images.teepublic.com/derived/production/designs/79318467_0/1756103300/i_p:c_ffffff,s_630,q_90.jpg)](https://www.google.com/url?sa=t&source=web&rct=j&url=https%3A%2F%2Fwww.teepublic.com%2Ft-shirt%2F79318467-rocky-amaze-fist-my-bump-project-hail-mary-andy-we&ved=0CBYQjRxqFwoTCKCfz9iIiZcDFQAAAAAdAAAAABA5&opi=89978449)`,N=`---
 date: 2026-09-28
 tags:
   - algorithms
@@ -625,7 +624,7 @@ Further, to prevent overfitting with regression there are 3 methods:
 - Regularization ->  Shrink the parameter weights towards 0
 	- L1 reduces some weights to 0, in effect removing them 
 	- L2 shrinks all weights towards 0, but never 0
-`,de=`---
+`,H=`---
 date: 2026-10-07
 tags:
   - machine-learning
@@ -640,7 +639,7 @@ If you needed to interpret this model such as through the following example, you
 In order to retrieve the best logistic regression function, the method of Maximum Likelihood Estimation is used which gives us the cost function for logistic regression. The cost function from linear regression cannot be used as the squared-difference between prediction through sigmoid and the actual target label would result in a non-convex curve. This means gradient descent may not be able to find the global minimum and could land in a local minimum instead.![[Pasted image 20261007205955.png]]
 To find the best line, we use the process of gradient descent: you compute the derivative of the cost to update the weights and b-value by taking a step (through learning rate) in the opposite direction of the derivative. This means you get values that are closer to the minimum cost/error. We repeat this process until the costs/error plateaus. These are the formulas here. ![[Pasted image 20261007210256.png]]
 
-`,ce=`---
+`,G=`---
 date: 2026-11-26
 tags:
   - agents
@@ -667,7 +666,7 @@ Based on many memories, reflections can be created. These are higher-level and g
 
 Memory was something that was most interesting to me. When it comes to agents such as OpenClaw from earlier this year, or rather any agent - we see instances of the agent performing actions that don't align with user visions e.g. deleting all emails even though the user may have requested to not have emails deleted unless the agent had confirmed with the user. The fact that the agent may have continued to do so means there's could have been a failure in the memory module because from the agent perspective, the importance of this specific user instruction was not given high importance. Such errors are helpful for debugging as following this mistake, the memory module can be reprogrammed to enable better importance scoring algorithms. 
 
-But of course, memory is only one piece. I'll be exploring future pieces of the puzzle in future logs. Sidenote: I think it's so interesting how researchers are abstracting human processes and behaviours to replicate in AI agents. `,ue=`---
+But of course, memory is only one piece. I'll be exploring future pieces of the puzzle in future logs. Sidenote: I think it's so interesting how researchers are abstracting human processes and behaviours to replicate in AI agents. `,U=`---
 date: 2026-10-26
 tags:
   - neural-networks
@@ -697,7 +696,7 @@ What are convolution layers?
 	- faster computation 
 	- less training data/less prone to overfitting
 - CNN = when a neural network has many convolutional layers
-`,me=`---
+`,X=`---
 date: 2026-10-22
 tags:
   - neural-networks
@@ -723,7 +722,7 @@ There's a reason the field has progressed towards using ReLU activation function
 It's because:
 1) Compared to sigmoid function which includes exponentials, it is quicker to compute ReLU and this leads to more efficiency during gradient descent.
 2) The sigmoid function has two parts of the graph that are flat, so minimizing the loss with gradient descent process is harder than in ReLU which only has a single flat portion in the curve. This causes a vanishing gradient problem because the partial derivative in these regions would be close to 0 in these flat regions which means that weight updates would stall.
-However, for the output layer (depending on the final answer), the above activation functions may be useful in those cases.`,ge=`---
+However, for the output layer (depending on the final answer), the above activation functions may be useful in those cases.`,Y=`---
 date: 2026-10-11
 tags:
   - machine-learning
@@ -740,7 +739,7 @@ This is a visual of a neural network:
 - Why do we have activation functions? This is to [capture nonlinearities](https://developers.google.com/machine-learning/crash-course/neural-networks/activation-functions) between features and the label in the target problem you are modelling. Adding more layers will not help unless you have non-linear activation functions as the neural network would only be learning to model linear patterns. The ReLU activation function for instance is not linear and it returns anything < 0 as 0 and if anything greater than or equal to 0, the original input value. It's commonly used within hidden layer neurons.
 ![[Pasted image 20261011214837.png|245]]
 
-- With multi-class classification, the total amount of neurons that will be composing the output layer will correspond to the number of classes. For example, if 10 classes, there will be 10 neurons within the final output layer (and if using Softmax activation function), these outputs are the probabilities for each class summing to 1. `,pe=`---
+- With multi-class classification, the total amount of neurons that will be composing the output layer will correspond to the number of classes. For example, if 10 classes, there will be 10 neurons within the final output layer (and if using Softmax activation function), these outputs are the probabilities for each class summing to 1. `,Q=`---
 date: 2026-10-21
 tags:
   - machine-learning
@@ -754,7 +753,7 @@ Above, I’m creating a model with 3 layers of 25, 15, and 1 unit/neuron. Each n
 
 The model is made with Sequential. Compile then decides how it learns. You have the loss function (binary cross-entropy) and the optimizer (Adam, with a learning rate of 0.001)
 
-What’s interesting is that the actual learning, i.e. backpropagation, happens behind the scenes in Fit. Here it fits to X and y for 20 epochs, where one epoch is a full pass through the data.`,fe=`---
+What’s interesting is that the actual learning, i.e. backpropagation, happens behind the scenes in Fit. Here it fits to X and y for 20 epochs, where one epoch is a full pass through the data.`,$=`---
 date: 2026-11-17
 tags:
   - aws-exam
@@ -765,7 +764,7 @@ Using a combination of public and private keys is an asymmetric method of encryp
 
 Public keys can be shared and private keys are secret. The way that it works if your website is connected to a database for retrieving user account information - is that before database is stored, it's encrypted with the public key. Then in the server, that's where the private key lives (in config/env). When a user needs data, the server uses the private key to decrypt and then send it back to the browser. 
 
-`,ye=`---
+`,K=`---
 date: 2026-11-12
 tags:
   - aws-exam
@@ -777,7 +776,7 @@ I've solved algorithm problems with queues before, but today is the first time I
 It turns out this data structure is used in AWS SQS (Simple Queue Service). Here, if there are events from Application A that need to go to Application B, instead of it directly connecting, the items from A can be placed in a SQS. Then Application B will process items from the queue. You might be wondering why?
 
 This type of service is helpful when needing to make sure both applications (especially B) are not over capacity. Application B will only accept items from the queue if it has finished processing it's current events at its own pace. Then it will accept from the queue and this design keeps both applications from being over capacity and no events are lost! Hurrah! 
-`,we=`---
+`,V=`---
 date: 2026-12-14
 tags:
   - probability
@@ -796,7 +795,7 @@ Here, the average within each country slice stays the same, but it could be that
 
 This is not in the case provided, but let's say time spent increases by 1 in each.  If we assume same weightage as in the last example, we get the following calculation metric instead: 
 (0.8 x 6) + (0.2 x 11) = 7. 
-This time per DAU is still less than before although time spent increases. Fascinating! `,be=`---
+This time per DAU is still less than before although time spent increases. Fascinating! `,Z=`---
 date: 2026-11-10
 tags:
   - aws-exam
@@ -807,7 +806,7 @@ There's a template you have to follow but there are all of these commands that w
 There's !GetAtt which means getting attributes from resources. 
 It's a lot ngl and less intuitive than other sections of this course. 
 
-![[Pasted image 20261110224712.png|378]]`,ve=`---
+![[Pasted image 20261110224712.png|378]]`,J=`---
 date: 2026-12-20
 tags:
   - models
@@ -845,7 +844,7 @@ I did a teensy tiny test to compare between XGBoost and TabFM with the original 
 References:
 https://research.google/blog/introducing-tabfm-a-zero-shot-foundation-model-for-tabular-data/
 https://www.nature.com/articles/s41597-025-05680-8
-`,_e=`---
+`,ee=`---
 date: 2026-09-27
 tags:
   - tools
@@ -858,7 +857,7 @@ Now I understand the reason Docker is useful is because it combines
 1) image - which contains the code, runtimes, tools/instructions, library, configs etc. to run it 
 2) containers - running instance of the image 
 
-With one image, many containers can be made so the same code can be run in identical ways on any machine. Next steps will involve implementing for personal projects. `,ke=`---
+With one image, many containers can be made so the same code can be run in identical ways on any machine. Next steps will involve implementing for personal projects. `,te=`---
 date: 2026-12-23
 tags:
   - neural-networks
@@ -878,5 +877,5 @@ Turns out there's this [cool blog a few days ago answering this question ](https
 - For non-famous/obscure people, turns out there's not enough neurons for non-famous people so that means we have to share neurons with others. This is a cool efficiency workaround 
 	- if quantized architectures are more efficient, this means more obscure facts/people may be forgotten?
 
-I'm enjoying how we're getting answers to these whimsical + interesting questions now with AI capability improvements in the last few years. `,Ie="/assets/C115D99F-F0E1-4F7F-A4D9-D96EAB3A9B7E_1_201_a-BncNMoxS.webp",xe="/assets/Pasted%20image%2020260924191300-DEUuIQbG.webp",Te="/assets/Pasted%20image%2020260925014557-MRPlskpx.webp",Ae="/assets/Pasted%20image%2020260927232447-Cn_rue6I.webp",Pe="/assets/Pasted%20image%2020261007205245-BVMDblL7.webp",Se="/assets/Pasted%20image%2020261007205532-Dyq6xOKM.webp",Le="/assets/Pasted%20image%2020261007205955-tozaL1Ic.webp",je="/assets/Pasted%20image%2020261007210256-CEIgetVY.webp",De="/assets/Pasted%20image%2020261010221214-RBCnUAcG.webp",Ce="/assets/Pasted%20image%2020261010221801--S4qmuCl.webp",qe="/assets/Pasted%20image%2020261010222627-BqqGPLlw.webp",Me="/assets/Pasted%20image%2020261011213349-Bc5rDfvW.webp",Be="/assets/Pasted%20image%2020261011214837-CYAyvsUU.webp",Fe="/assets/Pasted%20image%2020261021211749-DPr_aP8T.webp",We="/assets/Pasted%20image%2020261026202606-fujYf4u1.webp",Ne="/assets/Pasted%20image%2020261026203927-Cs3xN9Ig.webp",ze="/assets/Pasted%20image%2020261031221025-4X2sO6Fw.webp",Ee="/assets/Pasted%20image%2020261103200303-U4a-RjgN.webp",Oe="/assets/Pasted%20image%2020261104105551-9WZ-6hn6.webp",Re="/assets/Pasted%20image%2020261104112037-C5tIhP14.webp",He="/assets/Pasted%20image%2020261105101914-p1v5JKg6.webp",Ge="/assets/Pasted%20image%2020261105212516-2l8nH3-S.webp",Ue="/assets/Pasted%20image%2020261107222406-D86Nh-E3.webp",Xe="/assets/Pasted%20image%2020261108222635-DPjUR6KU.webp",Ye="/assets/Pasted%20image%2020261110224712-CEXCAIbs.webp",Qe="/assets/Pasted%20image%2020261111205545-BBYBZ1R-.webp",$e="/assets/Pasted%20image%2020261114200743-BUjB-Apc.webp",Ve="/assets/Pasted%20image%2020261125094007-OhQyQfBF.webp",Ke="/assets/Pasted%20image%2020261125095434-D8BwK6z_.webp",Ze="/assets/Pasted%20image%2020261126223200-BmopxMj1.webp",Je="/assets/Pasted%20image%2020261126223645-CKMs3QtV.webp",et="/assets/Pasted%20image%2020261127185946-CstG-SlE.webp",tt="/assets/Pasted%20image%2020261129184629-BDaJqz73.webp",at="/assets/Pasted%20image%2020261129185603-CxfPk2Tk.webp",nt="/assets/Pasted%20image%2020261129185958-B3iaqD0h.webp",ot="/assets/Pasted%20image%2020261129190628-CEVUMfTw.webp",st="/assets/Pasted%20image%2020261129190848-CaQtSFig.webp",it="/assets/Pasted%20image%2020261203221606-D8yn_L_X.webp",rt="/assets/Pasted%20image%2020261203221633-BGEY4Iq_.webp",lt="/assets/Pasted%20image%2020261203222416-CMO1SpSb.webp",ht="/assets/Pasted%20image%2020261204210129-VIiL0UMO.webp",dt="/assets/Pasted%20image%2020261204210316%201-CKmf6tAr.webp",ct="/assets/Pasted%20image%2020261204211158-A6PrLxnM.webp",ut="/assets/Pasted%20image%2020261205224701-_SQMINap.webp",mt="/assets/Pasted%20image%2020261214165426-D6f7ZHxO.webp",gt="/assets/Pasted%20image%2020261216154518-D7HaSnJn.webp",pt="/assets/Pasted%20image%2020261220201215-DLB21x2B.webp",ft="/assets/Pasted%20image%2020261220205558-D2oOLHu9.webp",yt="/assets/Pasted%20image%2020261223232115-BD1lSrrU.webp",wt="2026-11-20",bt="2026-11-15",vt={"AWS exam prep":"2026-11-02","Freehand - Agent Harness paper":"2026-12-03","Happy Diwali!":"2026-11-08","LEGB scoping rules":"2026-11-01","S3 Storage":"2026-11-05","The Bitter Lesson":"2026-12-08","agent systems":"2026-11-27","agentic evals are not an afterthought":"2026-11-05","ai spending and diffusion":"2026-11-11","algorithm challenges":"2026-09-25","call me for your architecture diagram interpretation needs":"2026-11-04","data informs beliefs, beliefs do not inform data":"2026-10-03","data systems":"2026-11-07","design patterns for agent systems":"2026-11-29","developer exam takeaways":"2026-11-25","docker concepts":"2026-10-31",ec2:wt,"elastic container service summary":"2026-11-09","error codes":"2026-11-14","execution in age of ai":"2026-12-04","first entry! linear regression from scratch":"2026-09-24","from XGBoost to foundation models":"2026-12-16","how the internet mafia works":"2026-11-03",idempotency:bt,"lambda functions":"2026-11-13","lightweight harnesses might be it guys":"2026-12-05","logistic regression from scratch":"2026-10-10","logistic regression learnings and probabilities":"2026-09-25","logistic regression learnings":"2026-09-28","logistic regression revision":"2026-10-07","memory with agents in Smallville":"2026-11-26","multiclass neural networks":"2026-10-23","neural net training":"2026-10-22","neural nets review":"2026-10-10","neural nets with Tensorflow":"2026-10-19","public and private keys":"2026-11-17","queues!":"2026-11-12","simpson's paradox":"2026-12-14","so many commands":"2026-11-10","tabular foundation models":"2026-12-19","what does Docker do?":"2026-09-27","what information does a neuron store?":"2026-12-23"},I=t=>t.trim().replace(/^["']|["']$/g,"");function _t(t){const n=t.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n?/);if(!n)return{data:{},body:t};const s={};let o=null;for(const i of n[1].split(/\r?\n/)){const d=i.match(/^\s+-\s*(.*)$/);if(d&&o){Array.isArray(s[o])||(s[o]=[]),s[o].push(I(d[1]));continue}const l=i.match(/^([\w-]+):\s*(.*)$/);if(!l)continue;o=l[1];const c=l[2].trim();s[o]=c.startsWith("[")&&c.endsWith("]")?c.slice(1,-1).split(",").map(I).filter(Boolean):I(c)}return{data:s,body:t.slice(n[0].length)}}function kt(t,n){return t.replace(/%%[\s\S]*?%%/g,"").replace(/!\[\[([^\]|#]+\.(?:png|jpe?g|gif|webp|svg))(?:\|(\d+)(?:x\d+)?)?\]\]/gi,n).replace(/!\[\[[^\]]*\]\]/g,"").replace(/\[\[([^\]|#]+)(?:#[^\]|]*)?\|([^\]]+)\]\]/g,"$2").replace(/\[\[([^\]|#]+)(?:#[^\]]*)?\]\]/g,"$1").replace(/^((?:>[ \t]*)+)\[![\w-]+\][+-]?[ \t]*(.*)\n?/gm,(s,o,i)=>i.trim()?`${o}**${i.trim()}**
-`:"").replace(/^## Notes\s*$/m,"").trim()}const It=/^(`{3,}|~{3,})[^\n]*\n[\s\S]*?^\1[ \t]*$|`[^`\n]+`/gm,xt=/(\d+)/g;function Tt(t,n){const s=[],o=t.replace(It,d=>`${s.push(d)-1}`);return n(o,d=>d.replace(xt,(l,c)=>s[c]))}const At=/^\d{4}-\d{2}-\d{2}$/,Pt=t=>t.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"")||"note";function St(t,n,s=()=>""){const o=t.replace(/\.md$/,"").replace(/__QMARK__/g,"?").replace(/__HASH__/g,"#"),{data:i,body:d}=_t(n);let l=i.title;const c=Tt(d,(f,g)=>{let u=kt(f,s);const y=u.match(/^# (.+)$/m);return!l&&y&&(l=g(y[1].trim()),u=u.replace(y[0],"").trim()),g(u)});return!l&&!At.test(o)&&(l=o),{name:o,slug:Pt(o),data:i,title:l,content:c}}const Lt=Object.assign({"../content/daily/AWS exam prep.md":B,"../content/daily/Freehand - Agent Harness paper.md":F,"../content/daily/Happy Diwali!.md":W,"../content/daily/LEGB scoping rules.md":N,"../content/daily/S3 Storage.md":z,"../content/daily/The Bitter Lesson.md":E,"../content/daily/agent systems.md":O,"../content/daily/agentic evals are not an afterthought.md":R,"../content/daily/ai spending and diffusion.md":H,"../content/daily/algorithm challenges.md":G,"../content/daily/call me for your architecture diagram interpretation needs.md":U,"../content/daily/data informs beliefs, beliefs do not inform data.md":X,"../content/daily/data systems.md":Y,"../content/daily/design patterns for agent systems.md":Q,"../content/daily/developer exam takeaways.md":$,"../content/daily/docker concepts.md":V,"../content/daily/ec2.md":K,"../content/daily/elastic container service summary.md":Z,"../content/daily/error codes.md":J,"../content/daily/execution in age of ai.md":ee,"../content/daily/first entry! linear regression from scratch.md":te,"../content/daily/from XGBoost to foundation models.md":ae,"../content/daily/how the internet mafia works.md":ne,"../content/daily/idempotency.md":oe,"../content/daily/lambda functions.md":se,"../content/daily/lightweight harnesses might be it guys.md":ie,"../content/daily/logistic regression from scratch.md":re,"../content/daily/logistic regression learnings and probabilities.md":le,"../content/daily/logistic regression learnings.md":he,"../content/daily/logistic regression revision.md":de,"../content/daily/memory with agents in Smallville.md":ce,"../content/daily/multiclass neural networks.md":ue,"../content/daily/neural net training.md":me,"../content/daily/neural nets review.md":ge,"../content/daily/neural nets with Tensorflow.md":pe,"../content/daily/public and private keys.md":fe,"../content/daily/queues!.md":ye,"../content/daily/simpson's paradox.md":we,"../content/daily/so many commands.md":be,"../content/daily/tabular foundation models.md":ve,"../content/daily/what does Docker do__QMARK__.md":_e,"../content/daily/what information does a neuron store__QMARK__.md":ke}),jt=Object.assign({"../content/daily/media/C115D99F-F0E1-4F7F-A4D9-D96EAB3A9B7E_1_201_a.webp":Ie,"../content/daily/media/Pasted image 20260924191300.webp":xe,"../content/daily/media/Pasted image 20260925014557.webp":Te,"../content/daily/media/Pasted image 20260927232447.webp":Ae,"../content/daily/media/Pasted image 20261007205245.webp":Pe,"../content/daily/media/Pasted image 20261007205532.webp":Se,"../content/daily/media/Pasted image 20261007205955.webp":Le,"../content/daily/media/Pasted image 20261007210256.webp":je,"../content/daily/media/Pasted image 20261010221214.webp":De,"../content/daily/media/Pasted image 20261010221801.webp":Ce,"../content/daily/media/Pasted image 20261010222627.webp":qe,"../content/daily/media/Pasted image 20261011213349.webp":Me,"../content/daily/media/Pasted image 20261011214837.webp":Be,"../content/daily/media/Pasted image 20261021211749.webp":Fe,"../content/daily/media/Pasted image 20261026202606.webp":We,"../content/daily/media/Pasted image 20261026203927.webp":Ne,"../content/daily/media/Pasted image 20261031221025.webp":ze,"../content/daily/media/Pasted image 20261103200303.webp":Ee,"../content/daily/media/Pasted image 20261104105551.webp":Oe,"../content/daily/media/Pasted image 20261104112037.webp":Re,"../content/daily/media/Pasted image 20261105101914.webp":He,"../content/daily/media/Pasted image 20261105212516.webp":Ge,"../content/daily/media/Pasted image 20261107222406.webp":Ue,"../content/daily/media/Pasted image 20261108222635.webp":Xe,"../content/daily/media/Pasted image 20261110224712.webp":Ye,"../content/daily/media/Pasted image 20261111205545.webp":Qe,"../content/daily/media/Pasted image 20261114200743.webp":$e,"../content/daily/media/Pasted image 20261125094007.webp":Ve,"../content/daily/media/Pasted image 20261125095434.webp":Ke,"../content/daily/media/Pasted image 20261126223200.webp":Ze,"../content/daily/media/Pasted image 20261126223645.webp":Je,"../content/daily/media/Pasted image 20261127185946.webp":et,"../content/daily/media/Pasted image 20261129184629.webp":tt,"../content/daily/media/Pasted image 20261129185603.webp":at,"../content/daily/media/Pasted image 20261129185958.webp":nt,"../content/daily/media/Pasted image 20261129190628.webp":ot,"../content/daily/media/Pasted image 20261129190848.webp":st,"../content/daily/media/Pasted image 20261203221606.webp":it,"../content/daily/media/Pasted image 20261203221633.webp":rt,"../content/daily/media/Pasted image 20261203222416.webp":lt,"../content/daily/media/Pasted image 20261204210129.webp":ht,"../content/daily/media/Pasted image 20261204210316 1.webp":dt,"../content/daily/media/Pasted image 20261204211158.webp":ct,"../content/daily/media/Pasted image 20261205224701.webp":ut,"../content/daily/media/Pasted image 20261214165426.webp":mt,"../content/daily/media/Pasted image 20261216154518.webp":gt,"../content/daily/media/Pasted image 20261220201215.webp":pt,"../content/daily/media/Pasted image 20261220205558.webp":ft,"../content/daily/media/Pasted image 20261223232115.webp":yt}),Dt=Object.values([vt])[0]||{},x=Object.fromEntries(Object.entries(jt).map(([t,n])=>[t.split("/").pop(),n]));function Ct(t,n,s){const o=n.split("/").pop(),i=x[o]||x[o.replace(/\.[^.]+$/,".webp")];return i?`![${o}](<${i}>${s?` "${s}"`:""})`:""}function qt(t,n){const s=t.match(/\d{4}-\d{2}-\d{2}/),o=s?s[0]:n.date||n.created||Dt[t]||"",i=new Date(`${String(o).slice(0,10)}T12:00:00`);return isNaN(i)?null:i}const m=Object.entries(Lt).map(([t,n])=>{const{name:s,slug:o,data:i,title:d,content:l}=St(t.split("/").pop(),n,Ct),c=qt(s,i),f=(Array.isArray(i.tags)?i.tags:i.tags?[i.tags]:[]).map(u=>u.replace(/^#/,"")).filter(u=>u&&u!=="daily"),g=l.split(/\s+/).filter(Boolean).length;return{slug:o,title:d||(c?c.toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric"}).toLowerCase():o),date:c,tags:f,content:l,minutes:Math.max(1,Math.round(g/200))}}).filter(t=>t.content).sort((t,n)=>(n.date||0)-(t.date||0)),Mt=p.lazy(()=>C(()=>import("./NoteMarkdown-DypRWKT5.js"),__vite__mapDeps([0,1]))),A=t=>t?t.toLocaleDateString("en-US",{weekday:"short",month:"short",day:"numeric"}).toLowerCase():"",v=t=>t?t.toLocaleDateString("en-US",{month:"long",year:"numeric"}).toLowerCase():"undated";function P({tags:t}){return t.length===0?null:e.jsx("span",{className:"daily-tags",children:t.map(n=>e.jsxs("span",{children:["#",n]},n))})}function S({note:t}){return e.jsx("div",{className:"daily-body",children:e.jsx(p.Suspense,{fallback:e.jsx("p",{className:"daily-loading",children:"loading…"}),children:e.jsx(Mt,{content:t.content})})})}function Bt({slug:t}){const n=m.findIndex(d=>d.slug===t),s=m[n];T(s?s.title:"Blog");const o=m[n-1],i=m[n+1];return e.jsxs("main",{children:[e.jsxs("p",{className:"daily-byline",children:[e.jsx(b,{to:"/blog",children:"papiha joharapurkar"}),e.jsx("span",{"aria-hidden":"true",children:" / "}),e.jsx(b,{to:"/blog",children:"blog"})]}),s?e.jsxs("article",{children:[e.jsxs("p",{className:"daily-date",children:[A(s.date)," · ",s.minutes," min"]}),e.jsx("h1",{className:"daily-single-title",children:s.title}),e.jsx(P,{tags:s.tags}),e.jsx(S,{note:s}),e.jsxs("nav",{className:"daily-pager","aria-label":"More notes",children:[i?e.jsxs(b,{to:`/blog/${i.slug}`,children:["← ",i.title]}):e.jsx("span",{}),o&&e.jsxs(b,{to:`/blog/${o.slug}`,children:[o.title," →"]})]})]}):e.jsx("p",{children:"This note isn't published."})]})}const zt=()=>{const{slug:t}=q();T(t?null:"Blog");const[n,s]=p.useState("all"),[o,i]=p.useState(!1),[d,l]=p.useState(()=>new Set),c=a=>l(h=>{const r=new Set(h);return r.has(a)?r.delete(a):r.add(a),r}),[f,g]=p.useState(()=>new Set([v(new Date)])),u=a=>g(h=>{const r=new Set(h);return r.has(a)?r.delete(a):r.add(a),r}),y=a=>{s(a),g(a==="all"?new Set([v(new Date)]):new Set(m.filter(h=>h.tags.includes(a)).map(h=>v(h.date))))};if(t)return e.jsx(Bt,{slug:t});const _=["all",...new Set(m.flatMap(a=>a.tags))],L=o||n==="all"?_:["all",n,..._.filter(a=>a!=="all"&&a!==n)],j=a=>{a.target.offsetTop>a.currentTarget.firstElementChild.offsetTop+4&&i(!0)},D=m.filter(a=>n==="all"||a.tags.includes(n)),k=[];return D.forEach(a=>{const h=v(a.date),r=k.find(w=>w.label===h);r?r.notes.push(a):k.push({label:h,notes:[a]})}),e.jsxs("main",{children:[e.jsx(M,{subtitle:"Daily-ish logs about what I'm learning"}),m.length===0?e.jsx("p",{className:"daily-empty",children:"No notes yet. Check back soon."}):e.jsxs(e.Fragment,{children:[e.jsx("p",{className:"daily-intro",children:"I try to write a few days a week. Some days I revisit fundamentals. Other days I dig into what I'm learning for work or topics I'm exploring for myself."}),_.length>1&&e.jsxs("div",{className:"daily-filters-wrap",children:[e.jsx("div",{id:"daily-filters",className:"daily-filters","data-expanded":o,role:"group","aria-label":"Filter by tag",onFocus:j,children:L.map(a=>e.jsxs("button",{type:"button","aria-pressed":n===a,onClick:()=>y(a),children:["#",a," ",e.jsx("span",{className:"daily-count",children:a==="all"?m.length:m.filter(h=>h.tags.includes(a)).length})]},a))}),e.jsx("button",{type:"button",className:"daily-filters-more","aria-expanded":o,"aria-controls":"daily-filters",onClick:()=>i(a=>!a),children:o?"show less ▴":"all tags ▾"})]}),k.map(a=>{const h=f.has(a.label);return e.jsxs("section",{children:[e.jsx("h2",{className:"daily-month",children:e.jsxs("button",{type:"button",className:"daily-month-toggle","aria-expanded":h,onClick:()=>u(a.label),children:[e.jsx("span",{className:"daily-month-caret","aria-hidden":"true",children:"▾"}),a.label,e.jsx("span",{className:"daily-month-count",children:a.notes.length})]})}),h&&e.jsx("ul",{className:"daily-entries",children:a.notes.map(r=>{const w=d.has(r.slug);return e.jsxs("li",{className:"daily-entry","data-open":w,children:[e.jsxs("div",{className:"daily-row",children:[e.jsxs("button",{type:"button",className:"daily-toggle","aria-expanded":w,onClick:()=>c(r.slug),children:[e.jsx("span",{className:"daily-date",children:A(r.date)}),e.jsxs("span",{className:"daily-heading",children:[e.jsx("span",{className:"daily-title",children:r.title}),e.jsx(P,{tags:r.tags})]}),e.jsxs("span",{className:"daily-meta",children:[r.minutes," min"]})]}),e.jsx(b,{to:`/blog/${r.slug}`,className:"daily-open","aria-label":`Open ${r.title} on its own page`,children:"open ↗"})]}),w&&e.jsx(S,{note:r})]},r.slug)})})]},a.label)})]})]})};export{zt as default};
+I'm enjoying how we're getting answers to these whimsical + interesting questions now with AI capability improvements in the last few years. `,ne="/assets/C115D99F-F0E1-4F7F-A4D9-D96EAB3A9B7E_1_201_a-BncNMoxS.webp",ae="/assets/Pasted%20image%2020260924191300-DEUuIQbG.webp",oe="/assets/Pasted%20image%2020260925014557-MRPlskpx.webp",ie="/assets/Pasted%20image%2020260927232447-Cn_rue6I.webp",se="/assets/Pasted%20image%2020261007205245-BVMDblL7.webp",re="/assets/Pasted%20image%2020261007205532-Dyq6xOKM.webp",le="/assets/Pasted%20image%2020261007205955-tozaL1Ic.webp",he="/assets/Pasted%20image%2020261007210256-CEIgetVY.webp",de="/assets/Pasted%20image%2020261010221214-RBCnUAcG.webp",ce="/assets/Pasted%20image%2020261010221801--S4qmuCl.webp",ue="/assets/Pasted%20image%2020261010222627-BqqGPLlw.webp",me="/assets/Pasted%20image%2020261011213349-Bc5rDfvW.webp",ge="/assets/Pasted%20image%2020261011214837-CYAyvsUU.webp",pe="/assets/Pasted%20image%2020261021211749-DPr_aP8T.webp",fe="/assets/Pasted%20image%2020261026202606-fujYf4u1.webp",ye="/assets/Pasted%20image%2020261026203927-Cs3xN9Ig.webp",we="/assets/Pasted%20image%2020261031221025-4X2sO6Fw.webp",be="/assets/Pasted%20image%2020261103200303-U4a-RjgN.webp",ve="/assets/Pasted%20image%2020261104105551-9WZ-6hn6.webp",_e="/assets/Pasted%20image%2020261104112037-C5tIhP14.webp",ke="/assets/Pasted%20image%2020261105101914-p1v5JKg6.webp",Ie="/assets/Pasted%20image%2020261105212516-2l8nH3-S.webp",xe="/assets/Pasted%20image%2020261107222406-D86Nh-E3.webp",Te="/assets/Pasted%20image%2020261108222635-DPjUR6KU.webp",Ae="/assets/Pasted%20image%2020261110224712-CEXCAIbs.webp",Pe="/assets/Pasted%20image%2020261111205545-BBYBZ1R-.webp",Se="/assets/Pasted%20image%2020261114200743-BUjB-Apc.webp",Le="/assets/Pasted%20image%2020261125094007-OhQyQfBF.webp",De="/assets/Pasted%20image%2020261125095434-D8BwK6z_.webp",Ce="/assets/Pasted%20image%2020261126223200-BmopxMj1.webp",qe="/assets/Pasted%20image%2020261126223645-CKMs3QtV.webp",We="/assets/Pasted%20image%2020261127185946-CstG-SlE.webp",Be="/assets/Pasted%20image%2020261129184629-BDaJqz73.webp",Fe="/assets/Pasted%20image%2020261129185603-CxfPk2Tk.webp",Me="/assets/Pasted%20image%2020261129185958-B3iaqD0h.webp",je="/assets/Pasted%20image%2020261129190628-CEVUMfTw.webp",ze="/assets/Pasted%20image%2020261129190848-CaQtSFig.webp",Ee="/assets/Pasted%20image%2020261203221606-D8yn_L_X.webp",Oe="/assets/Pasted%20image%2020261203221633-BGEY4Iq_.webp",Re="/assets/Pasted%20image%2020261203222416-CMO1SpSb.webp",Ne="/assets/Pasted%20image%2020261204210129-VIiL0UMO.webp",He="/assets/Pasted%20image%2020261204210316%201-CKmf6tAr.webp",Ge="/assets/Pasted%20image%2020261204211158-A6PrLxnM.webp",Ue="/assets/Pasted%20image%2020261205224701-_SQMINap.webp",Xe="/assets/Pasted%20image%2020261214165426-D6f7ZHxO.webp",Ye="/assets/Pasted%20image%2020261216154518-D7HaSnJn.webp",Qe="/assets/Pasted%20image%2020261220201215-DLB21x2B.webp",$e="/assets/Pasted%20image%2020261220205558-D2oOLHu9.webp",Ke="/assets/Pasted%20image%2020261223232115-BD1lSrrU.webp",d=t=>t.trim().replace(/^["']|["']$/g,"");function Ve(t){const a=t.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n?/);if(!a)return{data:{},body:t};const n={};let e=null;for(const o of a[1].split(/\r?\n/)){const s=o.match(/^\s+-\s*(.*)$/);if(s&&e){Array.isArray(n[e])||(n[e]=[]),n[e].push(d(s[1]));continue}const i=o.match(/^([\w-]+):\s*(.*)$/);if(!i)continue;e=i[1];const r=i[2].trim();n[e]=r.startsWith("[")&&r.endsWith("]")?r.slice(1,-1).split(",").map(d).filter(Boolean):d(r)}return{data:n,body:t.slice(a[0].length)}}function Ze(t,a){return t.replace(/%%[\s\S]*?%%/g,"").replace(/!\[\[([^\]|#]+\.(?:png|jpe?g|gif|webp|svg))(?:\|(\d+)(?:x\d+)?)?\]\]/gi,a).replace(/!\[\[[^\]]*\]\]/g,"").replace(/\[\[([^\]|#]+)(?:#[^\]|]*)?\|([^\]]+)\]\]/g,"$2").replace(/\[\[([^\]|#]+)(?:#[^\]]*)?\]\]/g,"$1").replace(/^((?:>[ \t]*)+)\[![\w-]+\][+-]?[ \t]*(.*)\n?/gm,(n,e,o)=>o.trim()?`${e}**${o.trim()}**
+`:"").replace(/^## Notes\s*$/m,"").trim()}const Je=/^(`{3,}|~{3,})[^\n]*\n[\s\S]*?^\1[ \t]*$|`[^`\n]+`/gm,et=/(\d+)/g;function tt(t,a){const n=[],e=t.replace(Je,s=>`${n.push(s)-1}`);return a(e,s=>s.replace(et,(i,r)=>n[r]))}const nt=/^\d{4}-\d{2}-\d{2}$/,at=t=>t.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"")||"note";function ot(t,a,n=()=>""){const e=t.replace(/\.md$/,"").replace(/__QMARK__/g,"?").replace(/__HASH__/g,"#"),{data:o,body:s}=Ve(a);let i=o.title;const r=tt(s,(m,c)=>{let l=Ze(m,n);const h=l.match(/^# (.+)$/m);return!i&&h&&(i=c(h[1].trim()),l=l.replace(h[0],"").trim()),c(l)});return!i&&!nt.test(e)&&(i=e),{name:e,slug:at(e),data:o,title:i,content:r}}const it=Object.assign({"../content/daily/AWS exam prep.md":g,"../content/daily/Freehand - Agent Harness paper.md":p,"../content/daily/Happy Diwali!.md":f,"../content/daily/LEGB scoping rules.md":y,"../content/daily/S3 Storage.md":w,"../content/daily/The Bitter Lesson.md":b,"../content/daily/agent systems.md":v,"../content/daily/agentic evals are not an afterthought.md":_,"../content/daily/ai spending and diffusion.md":k,"../content/daily/algorithm challenges.md":I,"../content/daily/call me for your architecture diagram interpretation needs.md":x,"../content/daily/data informs beliefs, beliefs do not inform data.md":T,"../content/daily/data systems.md":A,"../content/daily/design patterns for agent systems.md":P,"../content/daily/developer exam takeaways.md":S,"../content/daily/docker concepts.md":L,"../content/daily/ec2.md":D,"../content/daily/elastic container service summary.md":C,"../content/daily/error codes.md":q,"../content/daily/execution in age of ai.md":W,"../content/daily/first entry! linear regression from scratch.md":B,"../content/daily/from XGBoost to foundation models.md":F,"../content/daily/how the internet mafia works.md":M,"../content/daily/idempotency.md":j,"../content/daily/lambda functions.md":z,"../content/daily/lightweight harnesses might be it guys.md":E,"../content/daily/logistic regression from scratch.md":O,"../content/daily/logistic regression learnings and probabilities.md":R,"../content/daily/logistic regression learnings.md":N,"../content/daily/logistic regression revision.md":H,"../content/daily/memory with agents in Smallville.md":G,"../content/daily/multiclass neural networks.md":U,"../content/daily/neural net training.md":X,"../content/daily/neural nets review.md":Y,"../content/daily/neural nets with Tensorflow.md":Q,"../content/daily/public and private keys.md":$,"../content/daily/queues!.md":K,"../content/daily/simpson's paradox.md":V,"../content/daily/so many commands.md":Z,"../content/daily/tabular foundation models.md":J,"../content/daily/what does Docker do__QMARK__.md":ee,"../content/daily/what information does a neuron store__QMARK__.md":te}),st=Object.assign({"../content/daily/media/C115D99F-F0E1-4F7F-A4D9-D96EAB3A9B7E_1_201_a.webp":ne,"../content/daily/media/Pasted image 20260924191300.webp":ae,"../content/daily/media/Pasted image 20260925014557.webp":oe,"../content/daily/media/Pasted image 20260927232447.webp":ie,"../content/daily/media/Pasted image 20261007205245.webp":se,"../content/daily/media/Pasted image 20261007205532.webp":re,"../content/daily/media/Pasted image 20261007205955.webp":le,"../content/daily/media/Pasted image 20261007210256.webp":he,"../content/daily/media/Pasted image 20261010221214.webp":de,"../content/daily/media/Pasted image 20261010221801.webp":ce,"../content/daily/media/Pasted image 20261010222627.webp":ue,"../content/daily/media/Pasted image 20261011213349.webp":me,"../content/daily/media/Pasted image 20261011214837.webp":ge,"../content/daily/media/Pasted image 20261021211749.webp":pe,"../content/daily/media/Pasted image 20261026202606.webp":fe,"../content/daily/media/Pasted image 20261026203927.webp":ye,"../content/daily/media/Pasted image 20261031221025.webp":we,"../content/daily/media/Pasted image 20261103200303.webp":be,"../content/daily/media/Pasted image 20261104105551.webp":ve,"../content/daily/media/Pasted image 20261104112037.webp":_e,"../content/daily/media/Pasted image 20261105101914.webp":ke,"../content/daily/media/Pasted image 20261105212516.webp":Ie,"../content/daily/media/Pasted image 20261107222406.webp":xe,"../content/daily/media/Pasted image 20261108222635.webp":Te,"../content/daily/media/Pasted image 20261110224712.webp":Ae,"../content/daily/media/Pasted image 20261111205545.webp":Pe,"../content/daily/media/Pasted image 20261114200743.webp":Se,"../content/daily/media/Pasted image 20261125094007.webp":Le,"../content/daily/media/Pasted image 20261125095434.webp":De,"../content/daily/media/Pasted image 20261126223200.webp":Ce,"../content/daily/media/Pasted image 20261126223645.webp":qe,"../content/daily/media/Pasted image 20261127185946.webp":We,"../content/daily/media/Pasted image 20261129184629.webp":Be,"../content/daily/media/Pasted image 20261129185603.webp":Fe,"../content/daily/media/Pasted image 20261129185958.webp":Me,"../content/daily/media/Pasted image 20261129190628.webp":je,"../content/daily/media/Pasted image 20261129190848.webp":ze,"../content/daily/media/Pasted image 20261203221606.webp":Ee,"../content/daily/media/Pasted image 20261203221633.webp":Oe,"../content/daily/media/Pasted image 20261203222416.webp":Re,"../content/daily/media/Pasted image 20261204210129.webp":Ne,"../content/daily/media/Pasted image 20261204210316 1.webp":He,"../content/daily/media/Pasted image 20261204211158.webp":Ge,"../content/daily/media/Pasted image 20261205224701.webp":Ue,"../content/daily/media/Pasted image 20261214165426.webp":Xe,"../content/daily/media/Pasted image 20261216154518.webp":Ye,"../content/daily/media/Pasted image 20261220201215.webp":Qe,"../content/daily/media/Pasted image 20261220205558.webp":$e,"../content/daily/media/Pasted image 20261223232115.webp":Ke}),u=Object.fromEntries(Object.entries(st).map(([t,a])=>[t.split("/").pop(),a]));function rt(t,a,n){const e=a.split("/").pop(),o=u[e]||u[e.replace(/\.[^.]+$/,".webp")];return o?`![${e}](<${o}>${n?` "${n}"`:""})`:""}const lt=Object.fromEntries(Object.entries(it).map(([t,a])=>{const{slug:n,content:e}=ot(t.split("/").pop(),a,rt);return[n,e]}));export{lt as noteContents};

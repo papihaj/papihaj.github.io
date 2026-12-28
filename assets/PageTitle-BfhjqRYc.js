@@ -1,0 +1,1 @@
+import{j as e}from"./vendor-MzRqY87f.js";function i({tagline:t,children:a}){return e.jsxs("h1",{className:"huge",children:[e.jsx("button",{type:"button",className:"tipped","aria-describedby":"page-tagline",children:a}),e.jsx("span",{className:"tip",role:"tooltip",id:"page-tagline",children:t})]})}export{i as P};
