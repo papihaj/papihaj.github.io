@@ -1,1 +1,0 @@
-import{r}from"./renderNote-CGhW_Yg1.js";import{noteContents as t}from"./daily-C0jKKsmc.js";import"./vendor-hWcJqYA0.js";import"./index-BTk-3Dr5.js";function p({slug:o}){return r(t[o]).body}export{p as default};
